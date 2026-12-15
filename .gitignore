@@ -1,0 +1,7 @@
+.venv*/
+*.tar.gz
+*.zip
+*.log
+.DS_Store
+Thumbs.db
+__pycache__/

@@ -1,0 +1,1056 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <title>NEUCOS 团队 | 东北大学能源催化与化学储能研究平台</title>
+  <meta name="description" content="NEUCOS团队：东北大学催化合成与水系储能开放合作平台，涵盖一个科学研究中心与若干工程研究中心。主攻锂电电解液、本质安全锌电池、超快充质子电池、锌水自储能制氢、同位素分离及高能量密度按需制氢。">
+  <meta name="keywords" content="NEUCOS, 东北大学, 水系电池, 催化有机合成, 质子电池, 按需制氢, 同位素分离, 锂电电解液, 孙宏滨, 李文豪, 孙挺">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#f0f7ff',
+              100: '#e0effe',
+              500: '#0284c7',
+              600: '#0369a1',
+              700: '#075985',
+              800: '#0c4a6e',
+              900: '#0f2744',
+              950: '#081726'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="student_pubs.css">
+  <style>
+    /* 高对比度 Hero 背景，确保所有文字均清晰可见 */
+    .hero-high-contrast {
+      background: linear-gradient(135deg, #0b1e36 0%, #102e52 50%, #0d284a 100%);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .text-glow {
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased font-sans">
+
+  <!-- ==================== Top Navigation Bar ==================== -->
+    <!-- ==================== 返回主站提示条 ==================== -->
+  <a href="/" class="back-to-journal group block bg-slate-900 hover:bg-sky-900 transition-colors">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex items-center justify-center gap-2 text-xs sm:text-[13px]">
+      <span class="text-slate-400 group-hover:text-sky-300 transition"><svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 12H5M11 18l-6-6 6-6"/></svg></span>
+      <span class="text-slate-300">返回</span>
+      <strong class="text-white font-bold tracking-tight">化学思考与科研札记</strong>
+      <span class="hidden sm:inline text-slate-500">· 孙宏滨的化学札记</span>
+    </div>
+  </a>
+
+<header class="sticky top-0 z-50 nav-blur border-b border-slate-200/80 transition-all">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Logo & Title -->
+        <a href="#home" class="flex items-center gap-3.5 group">
+          <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-sky-700 to-teal-500 flex items-center justify-center text-white font-black text-xl shadow-md group-hover:scale-105 transition">
+            NEU
+          </div>
+          <div>
+            <div class="text-base sm:text-lg font-black text-slate-900 tracking-tight flex items-center gap-2">
+              NEUCOS 团队
+              <span class="text-xs px-2 py-0.5 rounded-full bg-sky-100 text-sky-800 font-semibold hidden md:inline-block">开放科研平台</span>
+            </div>
+            <div class="text-xs text-slate-500 font-medium">东北大学 · 催化合成与水系储能创新共同体</div>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-1 xl:gap-2 text-sm font-semibold text-slate-600">
+          <a href="/" title="返回 化学思考与科研札记"
+             class="mr-1 px-2.5 py-2 rounded-lg border border-slate-300 text-slate-700 hover:text-sky-700 hover:border-sky-400 hover:bg-sky-50 transition flex items-center gap-1.5">
+            <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 12H5M11 18l-6-6 6-6"/></svg><span class="text-[13px]">化学札记</span>
+          </a>
+          <a href="#home" class="px-3 py-2 rounded-lg hover:text-sky-700 hover:bg-slate-100/80 transition">首页</a>
+          <a href="#framework" class="px-3 py-2 rounded-lg hover:text-sky-700 hover:bg-slate-100/80 transition">平台架构</a>
+          <a href="#directions" class="px-3 py-2 rounded-lg hover:text-sky-700 hover:bg-slate-100/80 transition">攻坚方向</a>
+          <a href="#projects" class="px-3 py-2 rounded-lg hover:text-sky-700 hover:bg-slate-100/80 transition">重大项目</a>
+          <a href="#publications" class="px-3 py-2 rounded-lg hover:text-sky-700 hover:bg-slate-100/80 transition">学术成果</a>
+          <a href="#student-pubs" class="px-3 py-2 rounded-lg hover:text-sky-700 hover:bg-slate-100/80 transition">培养成果</a>
+          <a href="#team" class="px-3 py-2 rounded-lg hover:text-sky-700 hover:bg-slate-100/80 transition">合作学者</a>
+          <a href="#alumni" class="px-3 py-2 rounded-lg hover:text-sky-700 hover:bg-slate-100/80 transition">桃李芬芳</a>
+          <a href="#join" class="px-3.5 py-2 rounded-lg bg-sky-600 text-white font-bold hover:bg-sky-700 shadow-sm transition flex items-center gap-1.5">
+            <span>交流合作</span>
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <div class="lg:hidden flex items-center">
+          <button id="mobileMenuBtn" class="p-2 rounded-lg text-slate-600 hover:bg-slate-100 focus:outline-none" aria-label="Toggle Menu">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobileMenu" class="hidden lg:hidden border-b border-slate-200 bg-white px-4 pt-2 pb-4 space-y-1 shadow-lg">
+      <a href="/" class="flex items-center gap-2 px-3 py-2.5 mb-1 rounded-md text-base font-bold bg-sky-50 text-sky-700 border border-sky-200">
+        <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 12H5M11 18l-6-6 6-6"/></svg>返回 化学思考与科研札记
+      </a>
+      <a href="#home" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-slate-100">首页</a>
+      <a href="#framework" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-slate-100">平台架构</a>
+      <a href="#directions" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-slate-100">攻坚方向</a>
+      <a href="#projects" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-slate-100">重大项目</a>
+      <a href="#publications" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-slate-100">学术成果</a>
+      <a href="#student-pubs" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-slate-100">培养成果</a>
+      <a href="#team" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-slate-100">合作学者</a>
+      <a href="#alumni" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-slate-100">桃李芬芳</a>
+      <a href="#join" class="block px-3 py-2 rounded-md text-base font-medium bg-sky-50 text-sky-700 font-bold">交流合作</a>
+      <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-slate-100">关于团队</a>
+    </div>
+  </header>
+
+  <!-- ==================== Hero Section (高对比度·彻底解决看不清问题) ==================== -->
+  <section id="home" class="hero-high-contrast text-white pt-14 pb-20 sm:pt-20 sm:pb-28 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="max-w-3xl">
+        <!-- 标签栏：高亮徽章 -->
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sky-950/80 border border-sky-400/40 text-xs font-bold tracking-wide text-sky-300 mb-6 shadow-sm">
+          <span class="w-2 h-2 rounded-full bg-teal-400 animate-pulse"></span>
+          NEUCOS 团队 · 无领导合作平台 · 催化合成与水系储能创新共同体
+        </div>
+
+        <!-- 主标：白字高反差 + 亮绿/亮青渐变，确保所有文字清晰醒目 -->
+        <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-tight sm:leading-tight mb-6 text-glow">
+          <span class="text-white drop-shadow">深耕本质安全储能，</span><br>
+          <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 via-teal-300 to-sky-300 font-black">引领绿色智能化工</span>
+        </h1>
+
+        <!-- 正文段落：高清晰度文本，解决用户反馈的模糊难辨问题 -->
+        <p class="text-base sm:text-lg lg:text-xl text-slate-100 font-normal leading-relaxed mb-8 drop-shadow-sm">
+          聚焦国家“双碳”战略与新质生产力重大需求，发挥 25 年跨学科融合与 15 年工程化实践积累。攻克化学/电化学“按需制氢”多相复杂动态平衡与本质安全水系电池关键瓶颈，打造从基础反应机理重构到重大装备核心部件国产化替代的科研新范式。
+        </p>
+
+        <!-- 按钮组 -->
+        <div class="flex flex-wrap items-center gap-4">
+          <a href="#directions" class="px-6 py-3.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-black shadow-lg shadow-sky-500/30 transition transform hover:-translate-y-0.5 flex items-center gap-2">
+            <span>六大重点攻坚方向</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+          </a>
+          <a href="#framework" class="px-6 py-3.5 rounded-xl bg-white/15 hover:bg-white/25 text-white font-bold backdrop-blur border border-white/20 transition">
+            了解平台架构 (双足并用)
+          </a>
+          <a href="#publications" class="px-6 py-3.5 rounded-xl bg-teal-500/20 hover:bg-teal-500/30 text-teal-200 border border-teal-400/40 font-bold transition">
+            代表学术论著 (165+ 篇)
+          </a>
+        </div>
+      </div>
+
+      <!-- Quick Metrics Strip -->
+      <div class="mt-16 grid grid-cols-2 md:grid-cols-5 gap-4 pt-10 border-t border-white/20">
+        <div class="bg-white/10 backdrop-blur p-4 rounded-xl border border-white/15 shadow-sm">
+          <div class="text-2xl sm:text-3xl font-black text-amber-300 font-mono">165+</div>
+          <div class="text-xs text-slate-200 mt-1 font-semibold">国内外高水平论著</div>
+        </div>
+        <div class="bg-white/10 backdrop-blur p-4 rounded-xl border border-white/15 shadow-sm">
+          <div class="text-2xl sm:text-3xl font-black text-sky-300 font-mono">489 万</div>
+          <div class="text-xs text-slate-200 mt-1 font-semibold">国家重大仪器专项课题</div>
+        </div>
+        <div class="bg-white/10 backdrop-blur p-4 rounded-xl border border-white/15 shadow-sm">
+          <div class="text-2xl sm:text-3xl font-black text-emerald-300 font-mono">32+</div>
+          <div class="text-xs text-slate-200 mt-1 font-semibold">谷歌学术 H 指数</div>
+        </div>
+        <div class="bg-white/10 backdrop-blur p-4 rounded-xl border border-white/15 shadow-sm">
+          <div class="text-2xl sm:text-3xl font-black text-teal-300 font-mono">10+ 项</div>
+          <div class="text-xs text-slate-200 mt-1 font-semibold">核心授权发明专利</div>
+        </div>
+        <div class="bg-white/10 backdrop-blur p-4 rounded-xl border border-white/15 shadow-sm col-span-2 md:col-span-1">
+          <div class="text-2xl sm:text-3xl font-black text-pink-300 font-mono">双足并进</div>
+          <div class="text-xs text-slate-200 mt-1 font-semibold">科学中心 + 工程中心</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== NEUCOS 团队架构：双足并进与合作平台 ==================== -->
+  <section id="framework" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-sky-100 text-sky-800 text-xs font-bold mb-3">
+          NEUCOS ARCHITECTURE
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">团队定位：无领导合作平台</h2>
+        <p class="text-slate-600 text-sm sm:text-base mt-3 leading-relaxed">
+          NEUCOS 源于东北大学催化有机合成课题组，历经二十年积淀，已从传统单一课题组全面走向<strong>“一个科学研究中心 + 若干工程研究中心”</strong>的开放研究共同体。不算脱离工程的理想账，也不做没有科学纵深的工程活。
+        </p>
+      </div>
+
+      <!-- 双足并用架构卡片 -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+        <!-- 左脚：科学研究中心 -->
+        <div class="bg-gradient-to-br from-slate-50 to-sky-50/50 rounded-2xl p-8 border border-sky-200/80 shadow-sm relative overflow-hidden">
+          <div class="w-12 h-12 rounded-xl bg-sky-600 text-white flex items-center justify-center font-black text-lg mb-5 shadow-sm">
+            左足
+          </div>
+          <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-sky-100 text-sky-800 mb-2 inline-block">源头创新 · 科学底座</span>
+          <h3 class="text-2xl font-black text-slate-900 mb-3">科学研究中心（催化与合成）</h3>
+          <p class="text-sm text-slate-600 leading-relaxed mb-6">
+            这是 NEUCOS 的永恒内核。催化与合成是整个化学相关体系的方法学基础与人才底座，提供新分子、新材料、新反应的源头，为理解合成化学、电化学与表界面行为提供根本语言。
+          </p>
+          <div class="bg-white p-4 rounded-xl border border-sky-100 text-xs text-slate-700 space-y-2">
+            <div><strong>中心负责人：</strong>李文豪 教授（教育部“长江学者”青年学者、清华大学博士）</div>
+            <div><strong>主攻重点：</strong>单原子催化机理、有机电合成方法学、微反应器连续流反应动力学</div>
+            <div><strong>核心支撑：</strong>为工程中心源源不断输送原创活性分子骨架与高活性催化材料</div>
+          </div>
+        </div>
+
+        <!-- 右脚：工程研究中心 -->
+        <div class="bg-gradient-to-br from-slate-50 to-teal-50/50 rounded-2xl p-8 border border-teal-200/80 shadow-sm relative overflow-hidden">
+          <div class="w-12 h-12 rounded-xl bg-teal-600 text-white flex items-center justify-center font-black text-lg mb-5 shadow-sm">
+            右足
+          </div>
+          <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-teal-100 text-teal-800 mb-2 inline-block">产业出口 · 工程落地</span>
+          <h3 class="text-2xl font-black text-slate-900 mb-3">工程研究中心（水系储能与新能源）</h3>
+          <p class="text-sm text-slate-600 leading-relaxed mb-6">
+            面向有明确产业化前景与国家战略需求的应用问题，强调整体工程约束、真实工况与可落地性。把分散的电化学与储能研究力量聚成合伙平台，打通“从材料到系统”的全链条。
+          </p>
+          <div class="bg-white p-4 rounded-xl border border-teal-100 text-xs text-slate-700 space-y-2">
+            <div><strong>工程骨干：</strong>孙宏滨 教授、张鹏 副教授及跨学科工程团队</div>
+            <div><strong>首期落地：</strong>水系储能工程研究中心（本质安全水系锌电池、质子电池、电催化制氢）</div>
+            <div><strong>核心特色：</strong>信息互通、共享仪器设备、算力驱动，向千克级与安时级器件放大</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 开放合作机制条目 -->
+      <div class="bg-slate-50 rounded-2xl p-6 sm:p-8 border border-slate-200">
+        <h4 class="text-lg font-bold text-slate-900 mb-4 flex items-center gap-2">
+          <svg class="w-5 h-5 text-sky-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+          NEUCOS 创新平台合作运行机制
+        </h4>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-xs text-slate-600">
+          <div class="bg-white p-4 rounded-xl border border-slate-200/80">
+            <div class="font-bold text-slate-900 mb-1 text-sm">1. 产权黑盒机制</div>
+            <p>统一电化学测试接口标准；课题组保留核心材料配方黑盒与代号，充分保护知识产权与数据所有权。</p>
+          </div>
+          <div class="bg-white p-4 rounded-xl border border-slate-200/80">
+            <div class="font-bold text-slate-900 mb-1 text-sm">2. 数据交易与众包</div>
+            <p>论文投稿或审稿补充表征时，可在平台内发布原位测试与理论计算需求，由各方自有资源协助互补。</p>
+          </div>
+          <div class="bg-white p-4 rounded-xl border border-slate-200/80">
+            <div class="font-bold text-slate-900 mb-1 text-sm">3. 揭榜挂帅协作</div>
+            <p>承接重大横向课题需短期筛选配方时，发布原子化任务，由高熟练度科研人员跨组协作攻关。</p>
+          </div>
+          <div class="bg-white p-4 rounded-xl border border-slate-200/80">
+            <div class="font-bold text-slate-900 mb-1 text-sm">4. 数字基建与AI流</div>
+            <p>自主构建“轱豆系统 (Gudu 2.0)”与科研 AI 工具链，实现工时统计、数据流自动化与去情感化公允评价。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 六大核心科研与产业化推进方向 (详细展开) ==================== -->
+  <section id="directions" class="py-20 bg-slate-50 border-t border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-teal-100 text-teal-800 text-xs font-bold mb-3">
+          SIX CORE THRUSTS
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">六大科学攻关与市场化推进方向</h2>
+        <p class="text-slate-600 text-sm sm:text-base mt-3">兼具科学研究纵深与明确工程出口的硬核科技成果矩阵</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Thrust 1: 锂离子电池电解液 -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200/80 hover-card shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="w-10 h-10 rounded-xl bg-sky-100 text-sky-700 font-black flex items-center justify-center text-sm">01</span>
+              <span class="px-2 py-0.5 text-xs font-bold rounded-full bg-sky-50 text-sky-700 border border-sky-200">TRL 5~6</span>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">锂离子电池功能性电解液及添加剂</h3>
+            <p class="text-xs text-slate-600 leading-relaxed mb-4">
+              针对高电压快充体系界面副反应与产气瓶颈，开发碳酸酯基内盐离子液体添加剂（MI-EC）。DFT揭示其独特轨道能级（LUMO -0.82 eV），在电极表面优先成膜构建超薄坚固 SEI/CEI 膜，重塑 Li⁺ 溶剂化鞘层。
+            </p>
+            <div class="bg-slate-50 p-3 rounded-xl border border-slate-200 text-xs text-slate-600 space-y-1 mb-4">
+              <div><strong>实测性能：</strong>1.0 wt%添加量，0.5C循环500次容量保持率95.8%，10C超倍率容量提升18.8%</div>
+              <div><strong>标志成果：</strong><em>Adv. Funct. Mater.</em> 2026 (adfm.77416), <em>JMCA</em> 2026 (14, 9379)</div>
+            </div>
+          </div>
+          <div class="text-xs text-sky-700 font-semibold border-t border-slate-100 pt-3 flex items-center justify-between">
+            <span>市场：快充动力与大储电解液</span>
+            <span>推进中试送样 →</span>
+          </div>
+        </div>
+
+        <!-- Thrust 2: 锌离子电池 -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200/80 hover-card shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="w-10 h-10 rounded-xl bg-teal-100 text-teal-700 font-black flex items-center justify-center text-sm">02</span>
+              <span class="px-2 py-0.5 text-xs font-bold rounded-full bg-teal-50 text-teal-700 border border-teal-200">TRL 4~5</span>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">本质安全水系锌离子电池</h3>
+            <p class="text-xs text-slate-600 leading-relaxed mb-4">
+              立足中国丰产金属锌资源，从根本上解决起火隐患。提出分子级“螺旋立体构型”聚双氨基吩嗪正极锁死活性中心杜绝溶解；引入低浓度质子离子液体（20 mM）重构双电层，消除锌枝晶与析氢腐蚀。
+            </p>
+            <div class="bg-slate-50 p-3 rounded-xl border border-slate-200 text-xs text-slate-600 space-y-1 mb-4">
+              <div><strong>实测性能：</strong>35% 超深放电（DOD）循环超220h，对称电池稳定镀剥锌超2500h</div>
+              <div><strong>标志成果：</strong><em>Angew. Chem. Int. Ed.</em> 2025 (e202511399), <em>JAC</em> 2026</div>
+            </div>
+          </div>
+          <div class="text-xs text-teal-700 font-semibold border-t border-slate-100 pt-3 flex items-center justify-between">
+            <span>市场：楼宇数据中心本质安全UPS</span>
+            <span>10Ah电芯中试 →</span>
+          </div>
+        </div>
+
+        <!-- Thrust 3: 质子电池 -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200/80 hover-card shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="w-10 h-10 rounded-xl bg-amber-100 text-amber-800 font-black flex items-center justify-center text-sm">03</span>
+              <span class="px-2 py-0.5 text-xs font-bold rounded-full bg-amber-50 text-amber-800 border border-amber-200">TRL 5</span>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">超快充高倍率水系质子电池</h3>
+            <p class="text-xs text-slate-600 leading-relaxed mb-4">
+              利用水系 H⁺ 超快 Grotthuss 跳跃传质特性，开发大宗原料一步缩合的刚性稠环吩嗪醌（DHQPD）与单壁碳纳米管一体化电极。兼具超级电容器的秒级充电速率与二次电池的高比能量。
+            </p>
+            <div class="bg-slate-50 p-3 rounded-xl border border-slate-200 text-xs text-slate-600 space-y-1 mb-4">
+              <div><strong>实测性能：</strong>5 A/g 循环5000次保持率94.25%；全电池比能达245 Wh/kg，软包面载量达23 mg/cm²</div>
+              <div><strong>标志成果：</strong><em>Nature Communications</em> 2026, <em>Adv. Funct. Mater.</em> 2025, <em>J. Energy Storage</em> 2026</div>
+            </div>
+          </div>
+          <div class="text-xs text-amber-800 font-semibold border-t border-slate-100 pt-3 flex items-center justify-between">
+            <span>市场：替代铅酸电池/轨道调频电源</span>
+            <span>软包验证成功 →</span>
+          </div>
+        </div>
+
+        <!-- Thrust 4: 锌水电池中继制氢 -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200/80 hover-card shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="w-10 h-10 rounded-xl bg-purple-100 text-purple-700 font-black flex items-center justify-center text-sm">04</span>
+              <span class="px-2 py-0.5 text-xs font-bold rounded-full bg-purple-50 text-purple-700 border border-purple-200">TRL 3~4</span>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">锌水电池：自储能中继电解水制氢</h3>
+            <p class="text-xs text-slate-600 leading-relaxed mb-4">
+              破解传统电解水无法耐受风光毫秒级波动的瓶颈。构建“储能-产氢双模态解耦”体系：绿电波峰将锌还原为金属锌储能；断电或用氢时自发裂解水产氢兼输出电能。耦合小分子氧化将槽压降至0.4~0.6V。
+            </p>
+            <div class="bg-slate-50 p-3 rounded-xl border border-slate-200 text-xs text-slate-600 space-y-1 mb-4">
+              <div><strong>创新优势：</strong>吨氢电耗降至2.0 kWh/Nm³以下，电解能耗锐减60%，零混氢爆燃隐患</div>
+              <div><strong>标志成果：</strong><em>Nano Energy</em> 2026 (112328), <em>J. Phys. Chem. Lett.</em> 2025 (12864)</div>
+            </div>
+          </div>
+          <div class="text-xs text-purple-700 font-semibold border-t border-slate-100 pt-3 flex items-center justify-between">
+            <span>市场：弃风弃光就地消纳制氢</span>
+            <span>工程电堆研发 →</span>
+          </div>
+        </div>
+
+        <!-- Thrust 5: 同位素分离 -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200/80 hover-card shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="w-10 h-10 rounded-xl bg-rose-100 text-rose-700 font-black flex items-center justify-center text-sm">05</span>
+              <span class="px-2 py-0.5 text-xs font-bold rounded-full bg-rose-50 text-rose-700 border border-rose-200">15N: TRL 7 | D/13C: TRL 3</span>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">关键稳定同位素高效分离 (15N / D / 13C)</h3>
+            <p class="text-xs text-slate-600 leading-relaxed mb-4">
+              突破欧美深冷精馏与扩散法高能耗垄断，开创能质协同多相电化学连续交换分离技术，能耗降80%~90%。重点推进核能与创新药关键资源国产替代：<strong>15N 已签订重大装置设计合同进入工程设计阶段</strong>，D与13C概念验证中。
+            </p>
+            <div class="bg-slate-50 p-3 rounded-xl border border-slate-200 text-xs text-slate-600 space-y-1 mb-4">
+              <div><strong>应用场景：</strong>四代快堆U15N燃料、PET医学影像显像、氘代创新药与半导体退火</div>
+              <div><strong>重大合同：</strong>《硝酸15N生产装置的设计合同》《原理验证装置搭建》</div>
+            </div>
+          </div>
+          <div class="text-xs text-rose-700 font-semibold border-t border-slate-100 pt-3 flex items-center justify-between">
+            <span>市场：核电、同位素医药百亿赛道</span>
+            <span>工程设计交付中 →</span>
+          </div>
+        </div>
+
+        <!-- Thrust 6: 高能量密度按需制氢 -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200/80 hover-card shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-800 font-black flex items-center justify-center text-sm">06</span>
+              <span class="px-2 py-0.5 text-xs font-bold rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200">TRL 7~8 (实机验证)</span>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">高能量密度化学按需制氢：全自动实机</h3>
+            <p class="text-xs text-slate-600 leading-relaxed mb-4">
+              利用硼氢化钠（理论储氢10.8 wt%）常温固态安全储氢，破解高压瓶与液氢危化品限制。研制长寿命抗中毒多孔催化床层、双级气液分离与定时排液清洗机构，实现20 kPa自适应恒压平稳供氢。
+            </p>
+            <div class="bg-slate-50 p-3 rounded-xl border border-slate-200 text-xs text-slate-600 space-y-1 mb-4">
+              <div><strong>实机验证：</strong>联合航材院与中科院金属所完成全套工程样机研制，出厂检测验收合格</div>
+              <div><strong>应用前景：</strong>长航时无人机（航时提至4~6小时）、单兵脱网电源、应急静音发电</div>
+            </div>
+          </div>
+          <div class="text-xs text-emerald-800 font-semibold border-t border-slate-100 pt-3 flex items-center justify-between">
+            <span>市场：无人机、军民两用特种装备</span>
+            <span>实机已交付验收 →</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== Major Research Projects (重大项目) ==================== -->
+  <section id="projects" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center gap-3 mb-10">
+        <div class="w-1.5 h-7 bg-sky-600 rounded-full"></div>
+        <h2 class="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">承担国家重点研发及工程化任务</h2>
+      </div>
+
+      <div class="space-y-6">
+        <!-- Project 1 -->
+        <div class="bg-gradient-to-r from-sky-50 to-slate-50 rounded-2xl p-6 sm:p-8 border border-sky-200/80 relative overflow-hidden">
+          <div class="flex flex-wrap items-center justify-between gap-4 mb-3">
+            <span class="px-3 py-1 bg-sky-600 text-white text-xs font-black rounded-full uppercase tracking-wider">科技部国家重点研发计划重大科学仪器专项</span>
+            <span class="text-sm font-bold text-sky-800 font-mono">489 万元 · 课题负责</span>
+          </div>
+          <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mb-2">快速热化学反应过程分析仪应用及工程化（课题五）</h3>
+          <p class="text-xs text-slate-500 font-mono mb-4">项目编号：2022YFF0705100 / 课题编号：2022YFF0705105 (ZX20230010) | 科技部重点研发计划</p>
+          <p class="text-sm text-slate-700 leading-relaxed">
+            本项目针对复杂高温、多相、瞬态热化学反应过程，开展新型分析仪器的工程化放大与在线监测技术攻关。团队主导高精度反应控制与核心传感器关键部件的研制，为我国高端科学分析仪器的自主可控与工程化落地提供核心支撑。
+          </p>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200/80 hover-card shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-4 mb-2">
+            <span class="px-3 py-1 bg-teal-100 text-teal-800 text-xs font-bold rounded-full">国家自然科学基金面上项目</span>
+            <span class="text-sm font-bold text-slate-700 font-mono">65 万元 · 项目主持</span>
+          </div>
+          <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-1">铁纳米氧化物应用于选择性催化氢化及氢转移反应的研究</h3>
+          <p class="text-xs text-slate-400 font-mono mb-3">项目编号：21872020 | 国家自然科学基金委员会</p>
+          <p class="text-sm text-slate-600">
+            聚焦地球丰产第一过渡系金属（Fe），系统阐明铁纳米氧化物表面氢转移与非均相活化分子机制，构建不依赖贵金属的高活性、高化学选择性温和加氢催化体系。
+          </p>
+        </div>
+
+        <!-- Project 3 & 4 (Grid) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="bg-white rounded-2xl p-6 border border-slate-200/80 hover-card shadow-sm">
+            <span class="px-2.5 py-0.5 bg-amber-100 text-amber-800 text-xs font-bold rounded-full mb-3 inline-block">核心部件国产化替代 · 产学研转化</span>
+            <h4 class="text-lg font-bold text-slate-900 mb-2">测汞仪催化管与耐硫催化剂的开发</h4>
+            <p class="text-xs text-slate-500 mb-3">经费：25 万元 | 主持完成 | 解决分析仪器核心耗材被国外“卡脖子”现状</p>
+            <p class="text-sm text-slate-600">成功研制耐高硫腐蚀的测汞仪催化管，打破欧美仪器厂商原装耗材的垄断定价，实现高精度原位热裂解测汞仪核心消耗件的国产化替代。</p>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 border border-slate-200/80 hover-card shadow-sm">
+            <span class="px-2.5 py-0.5 bg-purple-100 text-purple-800 text-xs font-bold rounded-full mb-3 inline-block">稳定同位素产业化工程设计合同</span>
+            <h4 class="text-lg font-bold text-slate-900 mb-2">硝酸 15N 生产装置的设计开发与原理验证搭建</h4>
+            <p class="text-xs text-slate-500 mb-3">签署正式工程设计合同 | 联合中科院生态所与四川润泰特气等推进</p>
+            <p class="text-sm text-slate-600">攻克第四代核电与医学前驱体急需的稳定同位素分离难题，完成工程级连续富集图纸设计与小试浓缩验证。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== Publications (学术成果库) ==================== -->
+  <section id="publications" class="py-20 bg-slate-50 border-t border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+        <div>
+          <div class="flex items-center gap-3">
+            <div class="w-1.5 h-7 bg-sky-600 rounded-full"></div>
+            <h2 class="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">代表论著与学术成果库</h2>
+          </div>
+          <p class="text-slate-500 text-xs sm:text-sm mt-2">支持全库 165 篇学术论文实时交互检索、分类筛选与 DOI 在线跳转</p>
+        </div>
+        <div id="pubCountBadge" class="text-xs font-bold text-sky-800 bg-sky-100 px-3 py-1.5 rounded-full self-start md:self-auto font-mono">
+          加载中...
+        </div>
+      </div>
+
+      <!-- Filters & Search Bar -->
+      <div class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm mb-6 space-y-4">
+        <!-- Search -->
+        <div class="relative">
+          <svg class="w-5 h-5 text-slate-400 absolute left-3.5 top-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+          <input type="text" id="pubSearchInput" placeholder="检索论文标题、作者姓名（如：Niu Suyan, Wang Yao, Ju Na）、期刊名（如 Angewandte, Nature...）" class="w-full pl-11 pr-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-sky-500 focus:border-sky-500 text-sm">
+        </div>
+
+        <!-- Categories -->
+        <div class="flex flex-wrap items-center gap-2 pt-2 border-t border-slate-100 text-xs">
+          <span class="font-bold text-slate-500 mr-2">成果分类：</span>
+          <button class="cat-filter-btn tab-btn px-3 py-1.5 rounded-lg border border-slate-200 font-medium active" data-cat="representative">★ 精选代表作 (Top)</button>
+          <button class="cat-filter-btn tab-btn px-3 py-1.5 rounded-lg border border-slate-200 font-medium" data-cat="all">全部论文 (All)</button>
+          <button class="cat-filter-btn tab-btn px-3 py-1.5 rounded-lg border border-slate-200 font-medium" data-cat="battery">水系电池与电化学储能</button>
+          <button class="cat-filter-btn tab-btn px-3 py-1.5 rounded-lg border border-slate-200 font-medium" data-cat="catalysis">催化氢化与按需制氢</button>
+          <button class="cat-filter-btn tab-btn px-3 py-1.5 rounded-lg border border-slate-200 font-medium" data-cat="environment">重金属吸附与资源化</button>
+          <button class="cat-filter-btn tab-btn px-3 py-1.5 rounded-lg border border-slate-200 font-medium" data-cat="synthesis">微反应连续流与有机合成</button>
+        </div>
+
+        <!-- Years -->
+        <div class="flex flex-wrap items-center gap-1.5 pt-2 border-t border-slate-100 text-xs">
+          <span class="font-bold text-slate-500 mr-2">年度速览：</span>
+          <button class="year-filter-btn tab-btn px-2.5 py-1 rounded-md border border-slate-200 font-medium active" data-year="all">全部年份</button>
+          <button class="year-filter-btn tab-btn px-2.5 py-1 rounded-md border border-slate-200 font-medium font-mono" data-year="2027">2027</button>
+          <button class="year-filter-btn tab-btn px-2.5 py-1 rounded-md border border-slate-200 font-medium font-mono" data-year="2026">2026</button>
+          <button class="year-filter-btn tab-btn px-2.5 py-1 rounded-md border border-slate-200 font-medium font-mono" data-year="2025">2025</button>
+          <button class="year-filter-btn tab-btn px-2.5 py-1 rounded-md border border-slate-200 font-medium font-mono" data-year="2024">2024</button>
+          <button class="year-filter-btn tab-btn px-2.5 py-1 rounded-md border border-slate-200 font-medium font-mono" data-year="2023">2023</button>
+          <button class="year-filter-btn tab-btn px-2.5 py-1 rounded-md border border-slate-200 font-medium font-mono" data-year="2022">2022</button>
+          <button class="year-filter-btn tab-btn px-2.5 py-1 rounded-md border border-slate-200 font-medium font-mono" data-year="2021">2021</button>
+        </div>
+      </div>
+
+      <!-- Publication dynamic list -->
+      <div id="publicationList" class="space-y-4">
+        <!-- Rendered by main.js -->
+      </div>
+
+      <!-- Load more button -->
+      <div class="text-center mt-8">
+        <button id="loadMorePubsBtn" class="px-6 py-2.5 rounded-xl bg-white border border-slate-300 hover:bg-slate-100 text-slate-700 font-bold text-sm shadow-sm transition">
+          加载更多论文成果
+        </button>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==================== 研究生培养成果 · 每人一篇 SCI ==================== -->
+  <section id="student-pubs" class="py-20 bg-white border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-7 gap-4">
+        <div>
+          <div class="flex items-center gap-3">
+            <div class="w-1.5 h-7 bg-sky-600 rounded-full"></div>
+            <h2 class="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">研究生培养 · 每人一篇 SCI</h2>
+          </div>
+          <p class="text-slate-500 text-xs sm:text-sm mt-2">历届研究生与本组论著库的署名关联，按人可查、按篇可核</p>
+        </div>
+        <div class="text-xs font-bold text-teal-800 bg-teal-50 border border-teal-200 px-3 py-1.5 rounded-full self-start md:self-auto">
+          数据截至 <span id="spAsOf">2026-12</span>
+        </div>
+      </div>
+
+      <!-- 培养理念横幅 -->
+      <div class="sp-banner">
+        <div class="sp-banner-eyebrow">Graduate Training · 育人理念</div>
+        <h3 class="sp-banner-quote">研究生不是<em>耗材</em>，是论文的<em>第一作者</em></h3>
+        <p class="sp-banner-desc">
+          从入学起就独立承担课题、自己写论文、自己署第一作者。我们不把研究生当作项目里可替换的劳动力——
+          <strong><span id="spSince">2014</span> 级以来 <span id="spRecentN">45</span> 位毕业硕士中，
+          <span id="spRecentAny">43</span> 位在学期间有署名 SCI 论著，
+          <span id="spRecentFirst">37</span> 位以第一作者发表。</strong>
+          下面逐人列出可核验的署名记录。
+        </p>
+        <div class="sp-kpis">
+          <div class="sp-kpi">
+            <div class="sp-kpi-num"><span id="spStatTotal">102</span><small> 位</small></div>
+            <div class="sp-kpi-lbl">历届研究生<br>（硕士 80 · 博士 22）</div>
+          </div>
+          <div class="sp-kpi">
+            <div class="sp-kpi-num"><span id="spStatGraduated">69</span><small> 位</small></div>
+            <div class="sp-kpi-lbl">已毕业研究生<br>走向高校、院所与产业界</div>
+          </div>
+          <div class="sp-kpi">
+            <div class="sp-kpi-num"><span id="spStatAnyPct">96%</span></div>
+            <div class="sp-kpi-lbl">近十年毕业硕士<br>在学期间有署名 SCI</div>
+          </div>
+          <div class="sp-kpi">
+            <div class="sp-kpi-num"><span id="spStatFirstPct">82%</span></div>
+            <div class="sp-kpi-lbl">近十年毕业硕士<br>以第一作者发表 SCI</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 历年趋势 -->
+      <div class="sp-trend-box">
+        <div class="sp-trend-title">历年研究生署名论著 · 共 <span id="spStatPubs">92</span> 篇</div>
+        <p class="sp-trend-sub">每年由本组研究生署名发表的 SCI 论著篇数（同一篇不重复计数）；其中第一作者论文 <span id="spStatFirst">69</span> 人次。</p>
+        <div class="sp-trend" id="spTrend"></div>
+      </div>
+
+      <!-- 筛选 -->
+      <div class="sp-filters">
+        <div class="sp-filter-row">
+          <span class="sp-filter-label">查找</span>
+          <input type="text" id="spSearch" class="sp-search" placeholder="输入研究生姓名，如：王柏云 / 李东翔 / 牛素言">
+          <span class="sp-result-count" id="spResultCount">共 0 人</span>
+        </div>
+        <div class="sp-filter-row">
+          <span class="sp-filter-label">学位</span>
+          <button class="sp-fbtn is-active" data-key="degree" data-val="all">全部</button>
+          <button class="sp-fbtn" data-key="degree" data-val="硕士">硕士</button>
+          <button class="sp-fbtn" data-key="degree" data-val="博士">博士</button>
+          <span class="sp-filter-label" style="margin-left:14px">状态</span>
+          <button class="sp-fbtn" data-key="status" data-val="all">全部</button>
+          <button class="sp-fbtn is-active" data-key="status" data-val="grad">已毕业</button>
+          <button class="sp-fbtn" data-key="status" data-val="ongoing">在读 / 延期</button>
+          <label class="sp-check" style="margin-left:14px"><input type="checkbox" id="spOnlyFirst">仅看有第一作者论文</label>
+        </div>
+        <div class="sp-filter-row">
+          <span class="sp-filter-label">年级</span>
+          <button class="sp-fbtn is-active" data-key="range" data-val="recent">近十年（2014 级起）</button>
+          <button class="sp-fbtn" data-key="range" data-val="all">全部历届（2007 级起）</button>
+        </div>
+      </div>
+
+      <!-- 学生列表 -->
+      <div id="spList"></div>
+      <div class="text-center mt-4">
+        <button id="spLoadMore" class="sp-loadmore" style="display:none">加载更多研究生
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+      </div>
+
+      <!-- 口径说明 -->
+      <div class="sp-disclaimer">
+        <strong>数据口径与隐私说明：</strong>本板块由「孙教授的学生名录」与本页 143 篇学术论著库的作者署名自动关联生成，
+        仅统计论文年份落在该生入学年至毕业次年（在读生截至 2026 年）之间、且可在论著库中核验的记录；「第一作者」指论著作者列表首位。
+        2007–2013 级部分早期论文未被本论著库完整收录，相应条目留空，<strong>不代表该生未发表成果</strong>。
+        本页仅展示姓名、学位、入学年级与学术成果，不含学号、证件号、联系方式及任何内部备注。
+        如发现遗漏或署名需要更正，欢迎通过页面底部联系方式告知。
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 合作学者与核心骨干 (更新孙挺教授、李文豪教授) ==================== -->
+  <section id="team" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center gap-3 mb-10">
+        <div class="w-1.5 h-7 bg-sky-600 rounded-full"></div>
+        <h2 class="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">合作学者与学术骨干</h2>
+      </div>
+
+      <!-- 8 Faculty Members Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+        <!-- Sun Hongbin -->
+        <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover-card shadow-sm">
+          <span class="px-2.5 py-0.5 bg-sky-100 text-sky-800 text-xs font-bold rounded-full inline-block mb-3">教授 · 博士生导师</span>
+          <h3 class="text-xl font-bold text-slate-900 mb-1">孙宏滨 教授</h3>
+          <p class="text-xs text-slate-500 mb-3">清华大学博士 · 东北大学理学院</p>
+          <p class="text-xs text-slate-600 leading-relaxed">主攻多相按需制氢集成控制、本质安全水系电池、功能性电解液及重大分析仪器关键耗材国产化。</p>
+        </div>
+
+        <!-- Li Wenhao -->
+        <div class="bg-slate-50 rounded-2xl p-6 border-2 border-sky-600 hover-card shadow-sm relative">
+          <span class="absolute top-4 right-4 px-2 py-0.5 bg-sky-600 text-white text-xs font-bold rounded">科学中心负责人</span>
+          <span class="px-2.5 py-0.5 bg-sky-100 text-sky-800 text-xs font-bold rounded-full inline-block mb-3">教授 · 博士生导师</span>
+          <h3 class="text-xl font-bold text-slate-900 mb-1">李文豪 教授</h3>
+          <p class="text-xs text-slate-500 mb-3">清华大学博士 · 教育部青年长江学者</p>
+          <p class="text-xs text-slate-600 leading-relaxed">入选中国科协青年人才托举工程，主攻单原子催化剂介导的有机电合成方法学及不饱和键选择性转化。</p>
+        </div>
+
+        <!-- Sun Ting -->
+        <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover-card shadow-sm">
+          <span class="px-2.5 py-0.5 bg-slate-200 text-slate-700 text-xs font-bold rounded-full inline-block mb-3">资深教授 · 博士生导师</span>
+          <h3 class="text-xl font-bold text-slate-900 mb-1">孙挺 教授</h3>
+          <p class="text-xs text-slate-500 mb-3">东北大学理学院 · 教学名师</p>
+          <p class="text-xs text-slate-600 leading-relaxed">长期深耕无机化学、分析化学及环境功能材料研究，主持多项国家自然科学基金与科技部重大支撑课题。</p>
+        </div>
+
+        <!-- Xu Junli -->
+        <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover-card shadow-sm">
+          <span class="px-2.5 py-0.5 bg-slate-200 text-slate-700 text-xs font-bold rounded-full inline-block mb-3">教授 · 博士生导师</span>
+          <h3 class="text-xl font-bold text-slate-900 mb-1">徐君莉 教授</h3>
+          <p class="text-xs text-slate-500 mb-3">东北大学理学院化学系</p>
+          <p class="text-xs text-slate-600 leading-relaxed">主攻电化学、电催化分解水（OER/HER）、高熵氧化物催化合成及超级电容器储能电极研究。</p>
+        </div>
+
+        <!-- Wang Jun -->
+        <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover-card shadow-sm">
+          <span class="px-2.5 py-0.5 bg-slate-200 text-slate-700 text-xs font-bold rounded-full inline-block mb-3">教授 · 硕士生导师</span>
+          <h3 class="text-xl font-bold text-slate-900 mb-1">王军 教授</h3>
+          <p class="text-xs text-slate-500 mb-3">东北大学理学院化学系</p>
+          <p class="text-xs text-slate-600 leading-relaxed">主攻电催化与功能复合纳米材料、溶液化学与界面多相反应动力学调控。</p>
+        </div>
+
+        <!-- Zhang Peng -->
+        <div class="bg-slate-50 rounded-2xl p-6 border border-emerald-200/90 hover-card shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-0.5 bg-teal-100 text-teal-800 text-xs font-bold rounded-full">水系储能工程骨干</span>
+              <span class="text-[11px] font-mono font-bold text-emerald-700">49 篇 SCI</span>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 mb-1">张鹏 副教授</h3>
+            <p class="text-xs text-slate-500 mb-3">中科院兰州化物所博士 · 东北大学物理化学</p>
+            <p class="text-xs text-slate-600 leading-relaxed mb-4">主攻能源界面电化学、转换反应高比能电池界面与原位谱学表征，一作/通讯发表 <em>Chem. Soc. Rev.</em>、<em>Nature Commun.</em>、<em>JACS</em> (×2)、<em>Angew. Chem.</em> (×3) 等 27 篇，总引 3,332+ 次。</p>
+          </div>
+          <a href="members/zhang-peng/index.html" class="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-700 hover:text-emerald-900 pt-3 border-t border-slate-200/80 transition">
+            <span>访问个人科研主页</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <!-- Jia Yinggang -->
+        <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover-card shadow-sm">
+          <span class="px-2.5 py-0.5 bg-slate-200 text-slate-700 text-xs font-bold rounded-full inline-block mb-3">副教授 · 硕士生导师</span>
+          <h3 class="text-xl font-bold text-slate-900 mb-1">贾迎钢 副教授</h3>
+          <p class="text-xs text-slate-500 mb-3">东北大学理学院化学系</p>
+          <p class="text-xs text-slate-600 leading-relaxed">主攻有机功能材料、液晶及光电高分子合成、特种单体分子设计与结构性能改性。</p>
+        </div>
+
+        <!-- Feng Zhongmin -->
+        <div class="bg-slate-50 rounded-2xl p-6 border border-teal-200/90 hover-card shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-0.5 bg-teal-100 text-teal-800 text-xs font-bold rounded-full">副教授 · 硕士生导师</span>
+              <span class="text-[11px] font-mono font-bold text-teal-700">49 篇 SCI</span>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 mb-1">冯钟敏 副教授</h3>
+            <p class="text-xs text-slate-500 mb-3">东北大学理学院化学系 · 无机化学</p>
+            <p class="text-xs text-slate-600 leading-relaxed mb-4">主攻水环境 DGT 原位监测、SERS 痕量传感、多孔生物炭/MOFs 环境功能材料与电化学储能，在 <em>AFM</em>、<em>Adv. Sci.</em>、<em>Water Res.</em>、<em>Anal. Chem.</em> 等发表 SCI 论文 49 篇（一作 11 篇）。</p>
+          </div>
+          <a href="members/feng-zhongmin/index.html" class="inline-flex items-center gap-1.5 text-xs font-bold text-teal-700 hover:text-teal-900 pt-3 border-t border-slate-200/80 transition">
+            <span>访问个人科研主页</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <!-- Wang Yun -->
+        <div class="bg-slate-50 rounded-2xl p-6 border border-sky-200/90 hover-card shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-0.5 bg-sky-100 text-sky-800 text-xs font-bold rounded-full">副教授 · 合作骨干</span>
+              <span class="text-[11px] font-mono font-bold text-sky-700">39 篇 SCI</span>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 mb-1">王赟 副教授</h3>
+            <p class="text-xs text-slate-500 mb-3">沈阳大学副教授 · 吉林大学博士（原东北大学化学系）</p>
+            <p class="text-xs text-slate-600 leading-relaxed mb-4">主攻电化学储能与高熵/界面调控、静电纺丝多级孔纳米纤维与 DGT/SERS 环境传感，长期与孙挺教授团队深度合作，发表 <em>Energy Storage Mater.</em>、<em>Water Res.</em>、<em>Small</em> 等 SCI 论文 39 篇。</p>
+          </div>
+          <a href="members/wang-yun/index.html" class="inline-flex items-center gap-1.5 text-xs font-bold text-sky-700 hover:text-sky-900 pt-3 border-t border-slate-200/80 transition">
+            <span>访问个人科研主页</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- 青年学者与清华博士后（NEUCOS 毕业骨干） -->
+      <div class="mt-4 pt-10 border-t border-slate-200/80">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+          <div class="flex items-center gap-2.5">
+            <span class="px-2.5 py-1 rounded-full bg-purple-100 text-purple-800 text-xs font-extrabold tracking-wide">TSINGHUA POSTDOCS</span>
+            <h3 class="text-xl font-black text-slate-900">青年学者与博士后 · 从 NEUCOS 走向清华</h3>
+          </div>
+          <span class="text-xs text-slate-500">本组 2018 级硕博连读优秀毕业生 · 现均于清华大学精密仪器系从事博士后研究</span>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <!-- Wang Yao -->
+          <div class="bg-gradient-to-br from-purple-50/60 via-white to-teal-50/40 rounded-2xl p-6 border border-purple-200/80 hover-card shadow-sm flex flex-col sm:flex-row gap-5 items-start">
+            <img src="assets/images/avatar_wang_yao.jpg" alt="王瑶博士" class="w-24 h-30 object-cover object-top rounded-xl border-2 border-purple-200 shadow-sm shrink-0">
+            <div class="flex-1 flex flex-col justify-between h-full">
+              <div>
+                <div class="flex flex-wrap items-center gap-2 mb-1.5">
+                  <h4 class="text-lg font-black text-slate-900">王瑶 博士</h4>
+                  <span class="px-2 py-0.5 bg-purple-100 text-purple-800 text-[11px] font-bold rounded-full">清华大学精密仪器系博士后</span>
+                  <span class="text-[11px] font-mono font-bold text-teal-700">29 篇 SCI</span>
+                </div>
+                <p class="text-xs text-slate-500 mb-2.5">2018 级 NEUCOS 硕博连读（2025.06 博士毕业）· 水系有机电池方向开拓者</p>
+                <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                  聚焦含醌/吡嗪共轭有机电极分子设计与单壁碳纳米管复合电极，为课题组开辟水系有机/质子电池新方向；一作/共一发表 <em>Adv. Funct. Mater.</em> (IF=19)、<em>Small Methods</em>、<em>ACS Sustain. Chem. Eng.</em>、<em>J. Environ. Sci.</em>，参与发表 <em>Nature Commun.</em>、<em>Angew. Chem.</em>、<em>Small</em> 等 25 篇。
+                </p>
+              </div>
+              <a href="members/wang-yao/index.html" class="inline-flex items-center gap-1.5 text-xs font-bold text-purple-700 hover:text-purple-900 transition">
+                <span>进入王瑶个人科研主页（含 29 篇论文与履历）</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Wang Yiming -->
+          <div class="bg-gradient-to-br from-indigo-50/60 via-white to-sky-50/40 rounded-2xl p-6 border border-indigo-200/80 hover-card shadow-sm flex flex-col sm:flex-row gap-5 items-start">
+            <img src="assets/images/avatar_wang_yiming.jpg" alt="王一鸣博士" class="w-24 h-30 object-cover object-top rounded-xl border-2 border-indigo-200 shadow-sm shrink-0">
+            <div class="flex-1 flex flex-col justify-between h-full">
+              <div>
+                <div class="flex flex-wrap items-center gap-2 mb-1.5">
+                  <h4 class="text-lg font-black text-slate-900">王一鸣 博士</h4>
+                  <span class="px-2 py-0.5 bg-indigo-100 text-indigo-800 text-[11px] font-bold rounded-full">清华大学精密仪器系博士后</span>
+                  <span class="text-[11px] font-mono font-bold text-sky-700">37 篇 SCI</span>
+                </div>
+                <p class="text-xs text-slate-500 mb-2.5">2018 级 NEUCOS 硕博连读（2025.10 博士毕业）· 国家重点研发计划课题联系人</p>
+                <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                  横跨 MOFs 限域催化与精密仪器工程化，主导在线化学制氢样机、快速热化学反应过程分析仪及军工制氢项目研发；第一/通讯作者发表 <em>Nano Research</em>、<em>ACS AMI</em> (×3) 等 SCI 论文 6 篇，合作发表 <em>Nature Commun.</em>、<em>Angew. Chem.</em> 等，直接指导硕士发表 6 篇。
+                </p>
+              </div>
+              <a href="members/wang-yiming/index.html" class="inline-flex items-center gap-1.5 text-xs font-bold text-indigo-700 hover:text-indigo-900 transition">
+                <span>进入王一鸣个人科研主页（含 37 篇论文与项目）</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== Lab Culture & Alumni (桃李芬芳 · 育人墙) ==================== -->
+  <section id="alumni" class="py-20 bg-slate-50 border-t border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center gap-3 mb-4">
+        <div class="w-1.5 h-7 bg-sky-600 rounded-full"></div>
+        <h2 class="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">桃李芬芳 · 育人成果与学子寄语</h2>
+      </div>
+      <p class="text-slate-600 text-sm mb-12 max-w-2xl">
+        团队秉持“出品必精品、以教促研、以研哺教”的理念，悉心指导每一位研究生建立学术定力与解决复杂工程难题的能力。
+      </p>
+
+      <!-- Honors Strip -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-14">
+        <div class="bg-white rounded-2xl p-5 border-2 border-teal-500/60 shadow-sm text-center relative">
+          <span class="absolute top-3 right-3 px-2 py-0.5 bg-teal-100 text-teal-800 text-[10px] font-bold rounded">中农大研究员 · 博导</span>
+          <img src="assets/images/honor_liaoning_ai.jpg" alt="辽宁省优硕证书" class="h-44 object-contain mx-auto rounded-lg mb-3 border border-slate-100">
+          <h4 class="font-bold text-sm text-slate-900">辽宁省优秀硕士学位论文</h4>
+          <p class="text-xs text-teal-700 font-semibold">获奖学子：艾永建（中国农业大学研究员 · 博导）</p>
+        </div>
+        <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm text-center">
+          <img src="assets/images/honor_liaoning_zhou.jpg" alt="辽宁省优硕证书" class="h-44 object-contain mx-auto rounded-lg mb-3 border border-slate-100">
+          <h4 class="font-bold text-sm text-slate-900">辽宁省优秀硕士学位论文</h4>
+          <p class="text-xs text-slate-500">获奖学子：周俊杰（现清华大学博士毕业）</p>
+        </div>
+        <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm text-center">
+          <img src="assets/images/honor_wang_national_scholarship.jpg" alt="国家奖学金证书" class="h-44 object-contain mx-auto rounded-lg mb-3 border border-slate-100">
+          <h4 class="font-bold text-sm text-slate-900">研究生国家奖学金</h4>
+          <p class="text-xs text-slate-500">获奖学子：王婧婷、刘磊等多次斩获</p>
+        </div>
+        <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm text-center">
+          <img src="assets/images/honor_undergrad_advisor.jpg" alt="优秀指导教师" class="h-44 object-contain mx-auto rounded-lg mb-3 border border-slate-100">
+          <h4 class="font-bold text-sm text-slate-900">毕业论文优秀指导教师</h4>
+          <p class="text-xs text-slate-500">多次荣获校级、省级优秀本科/硕士导师</p>
+        </div>
+      </div>
+
+      <!-- Alumni Wall & Quotes -->
+      <h3 class="text-lg font-bold text-slate-900 mb-6 flex items-center gap-2">
+        <svg class="w-5 h-5 text-sky-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+        历届毕业学子去向与真挚寄语
+      </h3>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Quote 1: 艾永建（置于首位） -->
+        <div class="bg-white p-6 rounded-2xl border-2 border-teal-500/60 shadow-sm relative hover-card">
+          <span class="absolute top-4 right-4 px-2 py-0.5 bg-teal-100 text-teal-800 text-xs font-bold rounded">中农大研究员 · 博导</span>
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-full bg-teal-100 text-teal-700 font-bold flex items-center justify-center text-sm">建</div>
+            <div>
+              <div class="font-bold text-slate-900 text-sm">艾永建（2014 级硕士）</div>
+              <div class="text-xs text-teal-700 font-semibold">中国农业大学研究员 · 博士生导师 · 清华大学博士</div>
+            </div>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed italic">
+            “提前做好职业规划并为之不懈奋斗。抛弃杂念，警惕三心二意，要脚踏实地干下去。愿以梦为马，不负韶华！”
+          </p>
+        </div>
+
+        <!-- Quote 2: 刘磊 -->
+        <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover-card">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-full bg-sky-100 text-sky-700 font-bold flex items-center justify-center text-sm">磊</div>
+            <div>
+              <div class="font-bold text-slate-900 text-sm">刘磊（2015 级硕士）</div>
+              <div class="text-xs text-slate-500">国家奖学金获得者 · 清华大学机械系博士</div>
+            </div>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed italic">
+            “给学弟学妹的建议：在校时最重要的是能够静下心来长时间读书或深度阅读文献来输入的能力，而不是靠视觉冲击感强的碎片化信息。”
+          </p>
+        </div>
+
+        <!-- Quote 3: 周俊杰 -->
+        <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover-card">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-full bg-emerald-100 text-emerald-700 font-bold flex items-center justify-center text-sm">杰</div>
+            <div>
+              <div class="font-bold text-slate-900 text-sm">周俊杰（2015 级硕士）</div>
+              <div class="text-xs text-slate-500">辽宁省优秀硕士学位论文 · 清华大学博士</div>
+            </div>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed italic">
+            “多想一下入学时对每个学生提出来的三个问题，明确科研初衷与奋斗方向，真正把精力用在刀刃上。”
+          </p>
+        </div>
+
+        <!-- Quote 4 -->
+        <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-full bg-purple-100 text-purple-700 font-bold flex items-center justify-center text-sm">丽</div>
+            <div>
+              <div class="font-bold text-slate-900 text-sm">齐丽（2015 级硕士）</div>
+              <div class="text-xs text-slate-500">省重点中学化学骨干名师</div>
+            </div>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed italic">
+            “在校期间培养独立思考与自信意识非常重要，能够在以后的陌生环境中从容站稳脚跟。”
+          </p>
+        </div>
+
+        <!-- Quote 5 -->
+        <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-full bg-amber-100 text-amber-800 font-bold flex items-center justify-center text-sm">航</div>
+            <div>
+              <div class="font-bold text-slate-900 text-sm">姜瑞航（2016 级硕士）</div>
+              <div class="text-xs text-slate-500">万华化学集团 · 研发工程师</div>
+            </div>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed italic">
+            “科研中最宝贵的是善于发现问题、思考和解决问题的能力，以及务实严谨的心态和团队协作沟通能力。”
+          </p>
+        </div>
+
+        <!-- Quote 6 -->
+        <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-full bg-pink-100 text-pink-700 font-bold flex items-center justify-center text-sm">爽</div>
+            <div>
+              <div class="font-bold text-slate-900 text-sm">李爽（2015 级硕士）</div>
+              <div class="text-xs text-slate-500">波科国际医疗 · 注册专员</div>
+            </div>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed italic">
+            “遇事要沉着冷静，先规划好了再动手；珍惜在课题组的同学同窗情谊，这将是你一生的宝贵财富。”
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== Join Us (合作与加入) ==================== -->
+  <section id="join" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-gradient-to-br from-brand-900 via-brand-800 to-sky-900 rounded-3xl p-8 sm:p-14 text-white shadow-xl relative overflow-hidden">
+        <div class="relative z-10 max-w-3xl">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-400/20 text-teal-300 text-xs font-bold mb-5 border border-teal-400/30">
+            OPEN PARTNERSHIP · 开放合作
+          </div>
+
+          <h2 class="text-3xl sm:text-4xl font-black tracking-tight mb-6">
+            加入 NEUCOS：共同做大能源催化与化学储能创新平台
+          </h2>
+
+          <p class="text-slate-200 text-sm sm:text-base leading-relaxed mb-8">
+            NEUCOS 秉持合伙制平台理念：不追求行政认可，只追求理念一致。无论您从事催化合成、电化学机理、理论计算等基础研究，还是致力于水系电池、质子电池、电催化制氢等产业化工程攻关，均热忱欢迎依托平台共享算力、数据与测试资源，协同做大蛋糕。
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-8 text-slate-200">
+            <div class="bg-white/10 p-5 rounded-2xl backdrop-blur border border-white/10">
+              <h4 class="font-bold text-white text-base mb-2">研究生联合培养</h4>
+              <p class="text-xs leading-relaxed">遵循“最小的麻雀”培养理念，通过定制化开题与 AI 工作流赋能，培养解决复杂工程问题的拔尖人才。</p>
+            </div>
+            <div class="bg-white/10 p-5 rounded-2xl backdrop-blur border border-white/10">
+              <h4 class="font-bold text-white text-base mb-2">博士后与科研骨干</h4>
+              <p class="text-xs leading-relaxed">提供充裕科研经费与清华大学、沈阳化工大学等跨校跨机构深度协同支撑，支持申报国家青托与博新计划。</p>
+            </div>
+            <div class="bg-white/10 p-5 rounded-2xl backdrop-blur border border-white/10">
+              <h4 class="font-bold text-white text-base mb-2">产业界技术转化</h4>
+              <p class="text-xs leading-relaxed">面向新能源企业与战略新兴产业，提供电解液添加剂、本质安全电芯、同位素富集与按需制氢交钥匙方案。</p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-4">
+            <a href="#contact" class="px-7 py-3.5 rounded-xl bg-teal-400 hover:bg-teal-300 text-slate-950 font-black shadow-lg transition flex items-center gap-2">
+              <span>通过东北大学官方通道咨询对接</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== Footer (无个人敏感隐私·规范合规) ==================== -->
+  <footer id="contact" class="bg-slate-900 text-slate-400 py-16 border-t border-slate-800 text-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-slate-800">
+        <div class="md:col-span-6">
+          <div class="text-white text-lg font-black tracking-tight mb-2">
+            NEUCOS 团队 · 能源催化与化学储能研究平台
+          </div>
+          <div class="text-xs text-sky-400 font-semibold mb-4">
+            NorthEastern University Catalytic Organic Synthesis & Energy Storage Consortium
+          </div>
+          <p class="text-xs text-slate-400 leading-relaxed mb-4">
+            单位：东北大学理学院化学系 · 物理化学研究所<br>
+            地址：辽宁省沈阳市和平区文化路3号巷11号 东北大学化学大楼 / 化学 B 馆（邮编：110819）<br>
+            咨询渠道：欢迎通过东北大学理学院官方办公系统及校内平台联系团队教师与科研骨干。
+          </p>
+          <div class="text-xs text-slate-500">
+            &copy; 2026 NEUCOS 团队 · 东北大学。保留所有权利。
+          </div>
+        </div>
+
+        <div class="md:col-span-3">
+          <h4 class="text-white font-bold text-sm mb-4">快速链接</h4>
+          <ul class="space-y-2 text-xs">
+            <li><a href="/" class="hover:text-sky-300 text-slate-300 transition">化学思考与科研札记（主站）</a></li>
+            <li><a href="https://www.neu.edu.cn/" target="_blank" class="hover:text-white transition">东北大学官方网站</a></li>
+            <li><a href="http://lxy.neu.edu.cn/" target="_blank" class="hover:text-white transition">东北大学理学院</a></li>
+            <li><a href="https://www.tsinghua.edu.cn/" target="_blank" class="hover:text-white transition">清华大学化学系（母校合作）</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-3">
+          <h4 class="text-white font-bold text-sm mb-4">合作方向</h4>
+          <ul class="space-y-2 text-xs">
+            <li>科学研究中心（催化与合成）</li>
+            <li>水系储能工程研究中心（锌/质子电池）</li>
+            <li>同位素分离关键技术工程化</li>
+            <li>高能量密度化学按需制氢装备</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-8 text-center text-xs text-slate-500">
+        Designed for Excellence in Energy Catalysis & Advanced Chemical Energy Storage · NEUCOS Platform
+      </div>
+      <div class="mt-3 text-center text-xs text-slate-400">
+        <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer" class="hover:text-sky-300 transition">辽ICP备2026025117号-1</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== Abstract Modal ==================== -->
+  <div id="abstractModal" class="hidden fixed inset-0 z-50 modal-backdrop flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl relative max-h-[85vh] overflow-y-auto border border-slate-100">
+      <button onclick="closeAbstractModal()" class="absolute top-4 right-4 p-2 text-slate-400 hover:text-slate-600 rounded-lg hover:bg-slate-100 transition">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+      </button>
+
+      <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-sky-100 text-sky-800 inline-block mb-3">论文详情与摘要</span>
+      <h3 id="modalPaperTitle" class="text-lg sm:text-xl font-bold text-slate-900 mb-2 leading-snug"></h3>
+      <p id="modalPaperAuthors" class="text-xs text-slate-600 mb-2 leading-relaxed"></p>
+      <p id="modalPaperJournal" class="text-xs font-semibold text-sky-700 mb-4 font-mono"></p>
+
+      <div class="pt-4 border-t border-slate-100">
+        <h4 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Abstract</h4>
+        <p id="modalPaperAbstract" class="text-xs sm:text-sm text-slate-700 leading-relaxed text-justify bg-slate-50 p-4 rounded-xl border border-slate-100"></p>
+      </div>
+
+      <div class="mt-6 flex items-center justify-end gap-3">
+        <button onclick="closeAbstractModal()" class="px-4 py-2 bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold rounded-lg transition">关闭</button>
+        <a id="modalDoiLink" href="#" target="_blank" rel="noopener noreferrer" class="px-4 py-2 bg-sky-600 hover:bg-sky-700 text-white text-xs font-semibold rounded-lg transition inline-flex items-center gap-1.5">
+          <span>访问 DOI 全文</span>
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="student_pubs.data.js"></script>
+  <script src="publications.data.js"></script>
+  <script src="student_pubs.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
