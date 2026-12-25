@@ -395,11 +395,11 @@ const PUBLICATIONS_DATA = [
   {
     "id": 29,
     "title": "In Situ Etching-Growth Synthesis of Ce-Doped NiCo-LDH/CeO2 Catalyst for Efficient Hydrogen Generation from Concentrated NaBH4 Hydrolysis",
-    "author": "Yao, Hui, Chen, Xin, Han, Tianchen, Chen, Chen, Wang, Yiming and Sun, Hongbin",
+    "author": "Yao, Hui, Chen, Xin, Han, Tianchen, Chen, Chen, Wang, Yiming, Hao, Siqinhaolu, Jia, Mingjie, Shao, Die, Jia, Yinggang and Sun, Hong-Bin",
     "journal": "ACS Applied Materials & Interfaces",
     "year": "2025",
     "volume": "17",
-    "issue": "",
+    "issue": "47",
     "pages": "64480-64489",
     "doi": "10.1021/acsami.5c16794",
     "abstract": "",
