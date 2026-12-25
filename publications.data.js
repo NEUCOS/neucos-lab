@@ -394,6 +394,20 @@ const PUBLICATIONS_DATA = [
   },
   {
     "id": 29,
+    "title": "In Situ Etching-Growth Synthesis of Ce-Doped NiCo-LDH/CeO2 Catalyst for Efficient Hydrogen Generation from Concentrated NaBH4 Hydrolysis",
+    "author": "Yao, Hui, Chen, Xin, Han, Tianchen, Chen, Chen, Wang, Yiming and Sun, Hongbin",
+    "journal": "ACS Applied Materials & Interfaces",
+    "year": "2025",
+    "volume": "17",
+    "issue": "",
+    "pages": "64480-64489",
+    "doi": "10.1021/acsami.5c16794",
+    "abstract": "",
+    "category": "catalysis",
+    "representative": true
+  },
+  {
+    "id": 30,
     "title": "Integrated Dimeric Naphthoquinone 2,3-d Imidazole on Single-Walled Carbon Nanotubes Enables High-Rate and Stable Aqueous Proton Batteries",
     "author": "Wang, Y., Ju, N., Niu, S. Y., Zhang, W. L., Liu, X. Y., Wang, Y. M., Chen, X., Zhang, X. Y., Ai, Y. J., Sun, H. B. and Xu, G. W.",
     "journal": "Advanced Functional Materials",
@@ -407,7 +421,7 @@ const PUBLICATIONS_DATA = [
     "representative": true
   },
   {
-    "id": 30,
+    "id": 31,
     "title": "Oxygen-vacancy rich multi-level morphology HEO for high catalytic performance oxygen evolution reactions",
     "author": "Zhao, Miaomiao, Wang, Duo, Kang, Hongguang, Shi, Zhongning, Hu, Xianwei, Sun, Hongbin and Xu, Junli",
     "journal": "Chemical Communications",
@@ -421,7 +435,7 @@ const PUBLICATIONS_DATA = [
     "representative": true
   },
   {
-    "id": 31,
+    "id": 32,
     "title": "Polymeric Diaminophenazine with Spiral Architecture as Cathode Materials for Ultra-Stable Aqueous Zinc-Organic Batteries",
     "author": "Niu, Suyan, Zhao, Lingfei, Wang, Yao, Luo, Qi, Xue, Huichun, Ju, Na, Wang, Yiming, Zhu, Lin, Xu, Beibei, Sun, Limeng, Zhao, Yufei, Liu, Hao, Bouwer, James, Wang, Yun-Xiao, Dou, Shi-Xue, Liu, Hua-Kun, Xu, Guang-Wen, Sun, Hong-bin and Lai, Wei-Hong",
     "journal": "Angewandte Chemie International Edition",
@@ -435,7 +449,7 @@ const PUBLICATIONS_DATA = [
     "representative": true
   },
   {
-    "id": 32,
+    "id": 33,
     "title": "Short-process antimony management via Fe-incorporated layered MnO2: Ultrafast capture and direct battery reutilization",
     "author": "Wu, Guiyao, Yao, Zheng, Wang, Linshan, Jiang, Tong, Zhu, Guihua, Zhang, Xinyue and Sun, Hong-bin",
     "journal": "Separation and Purification Technology",
@@ -449,7 +463,7 @@ const PUBLICATIONS_DATA = [
     "representative": true
   },
   {
-    "id": 33,
+    "id": 34,
     "title": "Atomic-Level High-Entropy Nanozymes Enable Remarkable Endogenous Targeted Catalysis and Enhancing Tumor Photothermal Therapy",
     "author": "Ai, Y. J., Wang, Z. Y., Shi, W. H., Jia, X. M., Cui, M. Y., Sun, H. B., Ren, F. Z., He, M. Q. and Liang, Q. L.",
     "journal": "Advanced Materials",
@@ -463,7 +477,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 34,
+    "id": 35,
     "title": "Boosting electrochemical performance of V2O5 for aqueous zinc-ion batteries through a 2,3-dichloro-1,4-Naphthoquinone-enabled redox relay",
     "author": "Hao, Siqinhaolu, Jiang, Tong, Fu, You, Ju, Na, Shao, Die, Wang, Yao, Chen, Xin, Jia, Mingjie, Xu, Guangwen and Sun, Hongbin",
     "journal": "Materials Today Energy",
@@ -477,7 +491,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 35,
+    "id": 36,
     "title": "Efficient Electrocatalytic Oxidation of o-Phenylenediamine to 2,3-Diaminophenazine on Nitrogen-Doped Graphene for Low-Voltage Hydrogen Production",
     "author": "Luo, Shengyin, Wang, Yiming, Ju, Na, Wang, Yao, Niu, Suyan, Chen, Xin, Wang, Zhenyu, Jia, Mingjie, Chen, Chen, Liu, Zilong, Wang, Yangjin, Sun, Hongbin and Xu, Guangwen",
     "journal": "The Journal of Physical Chemistry Letters",
@@ -491,7 +505,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 36,
+    "id": 37,
     "title": "In Situ Reconstruction of Self-Supported Cu--Co--B Electrocatalyst to Achieve Highly Efficient Hydrogen Evolution",
     "author": "Chen, Chen, Du, Cengceng, Wang, Zhenyu, Chen, Xin, Wang, Yiming, Ju, Na, Fu, You, Liu, Zilong, Jia, Mingjie, Luo, Shenyin, Xu, Guangwen, Xu, Junli and Sun, Hong-bin",
     "journal": "Energy & Fuels",
@@ -505,7 +519,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 37,
+    "id": 38,
     "title": "In Situ Synthesis of Hierarchical Carbon-Encapsulated Pd Nanoparticles as an Efficient Semi-Hydrogenation Catalyst",
     "author": "Kong, Weijie, Zhang, Wenhui, Wang, Yiming, Chen, Xin, Ai, Yongjian, Hu, Zenan and Sun, Hong-Bin",
     "journal": "Catalysts",
@@ -519,7 +533,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 38,
+    "id": 39,
     "title": "Introducing Rh-doped Mg(OH)2 on Ni-MOF as a symmetry electrode for accelerating urea oxidation reaction assisted hydrogen evolution",
     "author": "Wang, Zhenyu, Wang, Yiming, Du, Cengceng, Liu, Yi, Luo, Shengyin, Chen, Xin, Zhang, Wenlong, Liu, Xinyu, Xu, Wenjuan, Zheng, Peng, Hong-bin, Sun and Xu, Guangwen",
     "journal": "Journal of the Taiwan Institute of Chemical Engineers",
@@ -533,7 +547,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 39,
+    "id": 40,
     "title": "Polyoxometalate-polypyrrole synergism: A new approach to boost oxide film formation for fabricating self-passivating organic coatings",
     "author": "Ren, Shucheng, Sun, Hong-bin, Meng, Fandi, Cui, Yu, Liu, Rui, Hu, Xianwei, Wang, Fuhui and Liu, Li",
     "journal": "Applied Surface Science",
@@ -547,7 +561,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 40,
+    "id": 41,
     "title": "Reduced Graphene Oxide-Coated Iridium Oxide as a Catalyst for the Oxygen Evolution Reaction in Alkaline Water Electrolysis",
     "author": "Luo, Shengyin, Zuo, Ziqing and Sun, Hongbin",
     "journal": "Molecules",
@@ -561,7 +575,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 41,
+    "id": 42,
     "title": "Strain-engineered Pt-Ni(OH)2 catalyst via a nickel boride intermediated method for high-current-density hydrogen evolution reaction",
     "author": "Du, C. C., Li, Y. S., Wang, Z. Y., Shi, L., Chen, X., Chen, C., Jia, M. J., Shao, D., Xie, L. P., Ai, Y. J., Sun, H. B. and Xu, G. W.",
     "journal": "Materials Today Sustainability",
@@ -575,7 +589,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 42,
+    "id": 43,
     "title": "Synergistic defense strategy in vanadium oxide cathodes via bulk sodium pillaring and surface diaminophenazine chelation for ultra-stable aqueous zinc-ion batteries",
     "author": "Shao, D., Hao, Sqhl, Niu, S. Y., Chen, X., Chen, C., Fu, Y., Ju, N., Wang, Y., Jiang, T., Jia, M. J., Yao, H., Huo, Y. Q. and Sun, H. B.",
     "journal": "Journal of Alloys and Compounds",
@@ -589,7 +603,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 43,
+    "id": 44,
     "title": "Triggering the oxide path mechanism of oxygen evolution reaction: Introducing compressive strain on NiFe-LDH by partial replacement using Ba cations",
     "author": "Li, Zhaoyan, Wang, Duo, Kang, Hongguang, Shi, Zhongning, Hu, Xianwei, Sun, Hongbin and Xu, Junli",
     "journal": "Journal of Colloid and Interface Science",
@@ -603,7 +617,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 44,
+    "id": 45,
     "title": "Zr-Based MOFs Catalyzed Selective Transfer Hydrogenation of Nitrobenzaldehydes: the Harmony of Pore Size and Acidity",
     "author": "Chen, X., Guo, R. X., Wang, Y. M., Li, H., Li, C. R., Ai, Y. J., Wang, Y., Ju, N., Yao, H. and Sun, H. B.",
     "journal": "Asian Journal of Organic Chemistry",
@@ -617,7 +631,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 45,
+    "id": 46,
     "title": "Constructing surface concave defects on NiFe layered double hydroxides by electrochemical reduction for efficient oxygen evolution reaction",
     "author": "Li, Zhaoyan, Wang, Duo, Xu, Junli, Sun, Hongbin and Shi, Zhongning",
     "journal": "Chemical Engineering Journal",
@@ -631,7 +645,7 @@ const PUBLICATIONS_DATA = [
     "representative": true
   },
   {
-    "id": 46,
+    "id": 47,
     "title": "Engineering Low-Cost Organic Cathode for Aqueous Rechargeable Battery and Demonstrating the Proton Intercalation Mechanism for Pyrazine Energy Storage Unit",
     "author": "Niu, Suyan, Wang, Yao, Zhang, Jianwen, Wang, Yiming, Tian, Yaxiong, Ju, Na, Wang, Haipeng, Zhao, Shuya, Zhang, Xinyue, Zhang, Wenlong, Li, Chengrui and Sun, Hong-bin",
     "journal": "Small",
@@ -645,7 +659,7 @@ const PUBLICATIONS_DATA = [
     "representative": true
   },
   {
-    "id": 47,
+    "id": 48,
     "title": "Fused Functional Organic Material with the Alternating Conjugation of Quinone-Pyrazine as Cathode for Aqueous Zinc Ion Batteries",
     "author": "Wang, Yao, Niu, Suyan, Gong, Shanshan, Ju, Na, Jiang, Tong, Wang, Yiming, Zhang, Xinyue, Sun, Qi and Sun, Hong-bin",
     "journal": "Small Methods",
@@ -659,7 +673,7 @@ const PUBLICATIONS_DATA = [
     "representative": true
   },
   {
-    "id": 48,
+    "id": 49,
     "title": "Heteroatom-doped carbon attached to ultra-fine Fe-NiCoP as high-performance oxygen electrocatalyst for Zn-air batteries",
     "author": "Ren, Shucheng, Liu, Li, Meng, Fandi, Liu, Yongli, Xie, Yushi, Sun, Hong-bin, Yang, Yang, Yan, Haile and Wang, Fuhui",
     "journal": "Energy Storage Materials",
@@ -673,7 +687,7 @@ const PUBLICATIONS_DATA = [
     "representative": true
   },
   {
-    "id": 49,
+    "id": 50,
     "title": "Using -NH and -OH rich organic cathodes to explore proton transport in aqueous zinc-ion batteries",
     "author": "Zhang, Wenlong, Niu, Suyan, Wang, Yao, Wang, Zhenyu, Wang, Yiming, Ju, Na, Liu, Xinyu, Jia, Yinggang and Sun, Hongbin",
     "journal": "Chemical Communications",
@@ -687,7 +701,7 @@ const PUBLICATIONS_DATA = [
     "representative": true
   },
   {
-    "id": 50,
+    "id": 51,
     "title": "Barium-induced lattice expansion of Ni(OH)\\<sub\\>2\\</sub\\>: enhancing catalytic urea oxidation activity for energy-saving H\\<sub\\>2\\</sub\\> production",
     "author": "Du, Cengceng, Wang, Zhenyu, Wang, Yiming, Xu, Wenjuan, Huo, Yuqiu, Sun, Hongbin and Xu, Guangwen",
     "journal": "Dalton Transactions",
@@ -701,7 +715,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 51,
+    "id": 52,
     "title": "Constructing a synergistic catalyst by confining Pd within a MOF using an extended \\\"bottle-around-ship\\\" protocol",
     "author": "Yu, Wenqian, Wang, Yiming, Chen, Xin, Guo, Rongxiu, Jiang, Tong, Du, Cengceng, Zhang, Wenhui, Liu, Yuqing, Li, Chengrui, Han, Tianchen, Li, Hong, Ai, Yongjian and Sun, Hong-bin",
     "journal": "Microporous and Mesoporous Materials",
@@ -715,7 +729,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 52,
+    "id": 53,
     "title": "Enhanced electrocatalytic performance of NiFe layered double hydroxide for oxygen evolution reaction by CoW surface codoping",
     "author": "Li, Zhaoyan, Zhang, Yu, Liu, Zhaoshun, Sun, Hongbin, Shi, Zhongning and Xu, Junli",
     "journal": "International Journal of Hydrogen Energy",
@@ -729,7 +743,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 53,
+    "id": 54,
     "title": "Exceptionally-fast antimony removal by hollow rod assembly of Fe@MnO2 nanosheets: Sequential utilization as aqueous alkaline battery anode",
     "author": "Jiang, Tong, Wu, Guiyao, Fu, You, Wang, Yao, Hao, Siqinhaolu, Shao, Die, Xie, Nianyi, Guo, Ying, Zhang, Xinyue and Sun, Hongbin",
     "journal": "Journal of Environmental Chemical Engineering",
@@ -743,7 +757,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 54,
+    "id": 55,
     "title": "Low-temperature carbonization of bulk chemicals to yield low-surface carbon material for sodium-ion battery anodes",
     "author": "Liu, Xinyu, Wang, Yao, Wang, Zhenyu, Zhao, Shuya, Ju, Na, Wang, Yiming, Zhang, Wenlong and Sun, Hongbin",
     "journal": "Journal of Energy Storage",
@@ -757,7 +771,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 55,
+    "id": 56,
     "title": "Rh-Ni(OH)\\<sub\\>2\\</sub\\>/NF via hydrolysis galvanic replacement of boride: Unveiling an exceptional electrocatalyst for high-current alkaline hydrogen evolution",
     "author": "Du, Cengceng, Wang, Zhenyu, Chen, Xin, Wang, Yiming, Chen, Chen, Liu, Xinyu, Huo, Yuqiu, Sun, Hongbin and Xu, Guangwen",
     "journal": "International Journal of Hydrogen Energy",
@@ -771,7 +785,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 56,
+    "id": 57,
     "title": "Stable Sub-2-nm Fe\\<sub\\>3\\</sub\\>O\\<sub\\>4\\</sub\\> Particles Confined in P, N Co-Doped Carbon Derived from the Assembly of DPPF with PCN-222: A Promising Transfer Hydrogenation Catalyst",
     "author": "Liu, Yuqing, Wang, Yiming, Chen, Xin, Yu, Wenqian, Zhang, Wenhui, Du, Cengceng, Jiang, Tong, Li, Chengrui, Zhang, Xinyue, Jiang, Jiali, Guo, Rongxiu and Sun, Hong-bin",
     "journal": "Chemistryselect",
@@ -785,7 +799,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 57,
+    "id": 58,
     "title": "Synergy of Rh Nanoparticles With Fe\\<sub\\>3\\</sub\\>O\\<sub\\>4\\</sub\\> for Efficient Selective Catalytic Transfer Hydrogenation of Nitrostyrenes Using Stoichiometric Hydrazine Hydrate",
     "author": "Hu, Ze-Nan, Guo, Fangya, Zhang, Xiuxiu, Yu, Jie, Yin, Yaru, Zhang, Biying, Chen, Hua-Jun, Chang, Meijia, Wang, Yiming, Miao, Yalei, Zhang, Lan, Tian, Wenjie and Sun, Hong-bin",
     "journal": "Applied Organometallic Chemistry",
@@ -799,7 +813,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 58,
+    "id": 59,
     "title": "Ultrathin defect-rich nanosheets of NiFe-MOF with high specific capacitance and stability for supercapacitor",
     "author": "Dong, Wenyu, Liu, Zhaoshun, Sun, Hongbin, Shi, Zhongning and Xu, Junli",
     "journal": "Materials Today Chemistry",
@@ -813,7 +827,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 59,
+    "id": 60,
     "title": "Unveiling synergistic catalysis in reductive amination through a UiO-66-NH2@(PdAu)@MOF-808 sandwich nanostructure",
     "author": "Han, Tianchen, Wang, Yiming, Yu, Wenqian, Liu, Yuqing, Guo, Rongxiu, Chen, Xin, Zhang, Wenhui, Jiang, Tong, Du, Cengceng and Sun, Hong-bin",
     "journal": "Applied Catalysis a-General",
@@ -827,7 +841,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 60,
+    "id": 61,
     "title": "Determining the contribution of Mo single atoms components in MoO2 nanocatalyst in transfer hydrogenation",
     "author": "Hu, Ze-Nan, Ai, Yongjian, Zhao, Yan, Wang, Yiming, Ding, Kelong, Zhang, Wenhui, Guo, Rongxiu, Zhang, Xinyue, Cai, Xiangbin, Wang, Ning, Hu, Jianshe, Liang, Qionglin, Liu, Hongyang, Huang, Fei, Wu, Limin, Zhang, Jiangwei and Sun, Hong-bin",
     "journal": "Nano Research",
@@ -841,7 +855,7 @@ const PUBLICATIONS_DATA = [
     "representative": true
   },
   {
-    "id": 61,
+    "id": 62,
     "title": "Sea urchin-like MnO2 nanosheets 3D assembly for the ultra-fast adsorption of Sb(III) and the inspired prospect of aqueous SbO2- battery",
     "author": "Zhang, X. Y., Guo, R. X., Ai, Y. J., Jiang, T., Wang, Y., Wang, Y. M., Wang, L. S., Yang, Q. and Sun, H. B.",
     "journal": "Chemical Engineering Journal",
@@ -855,7 +869,7 @@ const PUBLICATIONS_DATA = [
     "representative": true
   },
   {
-    "id": 62,
+    "id": 63,
     "title": "Electrodeposition of defect-rich high entropy ZIF and its application in water oxidation",
     "author": "Dong, Wenyu, Pan, Qizhao, Liu, Zhaoshun, Sun, Hongbin, Shi, Zhongning and Xu, Junli",
     "journal": "International Journal of Hydrogen Energy",
@@ -869,7 +883,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 63,
+    "id": 64,
     "title": "Fe, Ni-modified ZIF-8 as a tensive precursor to derive N-doped carbon as Na and Li-ion batteries anodes",
     "author": "Jia, Hongna, Wang, Yao, Zhao, Shuya, Wang, Haipeng, Ju, Na, Zhang, Xinyue, Li, Hong, Sun, Zejun and Sun, Hong-Bin",
     "journal": "Nanotechnology",
@@ -883,7 +897,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 64,
+    "id": 65,
     "title": "High capacity adsorption of antimony in biomass-based composite and its consequential utilization as battery anode",
     "author": "Wang, Yao, Zhang, Xinyue, Ju, Na, Jia, Hongna, Sun, Zejun, Liang, Jiaxing, Guo, Rongxiu, Niu, Dun and Sun, Hong-bin",
     "journal": "Journal of Environmental Sciences",
@@ -897,7 +911,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 65,
+    "id": 66,
     "title": "Intelligent wearable devices based on nanomaterials and nanostructures for healthcare",
     "author": "Xie, Liping, Zhang, Zelin, Wu, Qiushuo, Gao, Zhuxuan, Mi, Gaotian, Wang, Renqiao, Sun, Hong-bin, Zhao, Yue and Du, Yanan",
     "journal": "Nanoscale",
@@ -911,7 +925,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 66,
+    "id": 67,
     "title": "P-induced bottom-up growth of Fe-doped Ni12P5 nanorod arrays for urea oxidation reaction",
     "author": "Xu, Wenjuan, Feng, Yanru, Sun, Zejun, Guo, Liutao, Li, Chengrui, Li, Hong, Wang, Yiming and Sun, Hong bin",
     "journal": "Journal of Colloid and Interface Science",
@@ -925,7 +939,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 67,
+    "id": 68,
     "title": "Sustainable antimony management via porphyrin ligand-based MOFs: From enrichment of antimony from water to the utilization in SbO2- based aqueous batteries",
     "author": "Zhang, Xinyue, Guo, Rongxiu, Guo, Ying, Ai, Yongjian, Jiang, Tong, Wu, Guiyao, Wang, Yao, Wang, Yiming, Ju, Na, Niu, Suyan, Chen, Xin, Wang, Linshan, Wang, Zhenyu, Chen, Shanliang, Jiang, Jiali and Sun, Hong-bin",
     "journal": "Journal of Environmental Chemical Engineering",
@@ -939,7 +953,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 68,
+    "id": 69,
     "title": "Synergizing the Cu-only catalyst with the amino-modified mesoporous double-shelled nanoreactor for the selective transfer hydrogenation of nitriles",
     "author": "Guo, Rongxiu, Zhang, Xinyue, Hu, Ze-Nan, Niu, Dun, Li, Xiaodong, Sun, Hongbin and Liang, Qionglin",
     "journal": "Journal of Environmental Chemical Engineering",
@@ -953,7 +967,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 69,
+    "id": 70,
     "title": "Triple boost to improve the lithium storage performance of hierarchical porous carbon",
     "author": "Ju, Na, Wu, Jiajing, Zhang, Jianghua, Ai, Yongjian, Wang, Yao, Zhang, Xinyue, Hu, Ze-Nan, Sun, Zejun and Sun, Hong-bin",
     "journal": "Journal of Energy Storage",
@@ -967,7 +981,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 70,
+    "id": 71,
     "title": "Ultra-Small High-Entropy Alloy Nanoparticles: Efficient Nanozyme for Enhancing Tumor Photothermal Therapy",
     "author": "Ai, Yongjian, He, Meng-Qi, Sun, Hua, Jia, Xiaomeng, Wu, Lei, Zhang, Xinyue, Sun, Hong-bin and Liang, Qionglin",
     "journal": "Advanced Materials",
@@ -981,7 +995,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 71,
+    "id": 72,
     "title": "W doping and surface reconstruction induced defects enabled high specific capacity of NiFeCoW-layered double hydroxide",
     "author": "Geng, Hang, Liu, Zhaoshun, Sun, Hongbin, Shi, Zhongning and Xu, Junli",
     "journal": "Materials Today Chemistry",
@@ -995,7 +1009,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 72,
+    "id": 73,
     "title": "A multi-step induced strategy to fabricate core-shell Pt-Ni alloy as symmetric electrocatalysts for overall water splitting",
     "author": "Xu, W. J., Chang, J. F., Cheng, Y. G., Liu, H. Q., Li, J. F., Ai, Y. J., Hu, Z. N., Zhang, X. Y., Wang, Y. M., Liang, Q. L., Yang, Y. and Sun, H. B.",
     "journal": "Nano Research",
@@ -1009,7 +1023,7 @@ const PUBLICATIONS_DATA = [
     "representative": true
   },
   {
-    "id": 73,
+    "id": 74,
     "title": "Encapsulating UiO-66-NH2@Pt with defective PCN-222 as an active armor to fabricate a sandwich-type nanocatalyst for the tandem synthesis via hydrogenation of nitroarenes",
     "author": "Li, Hong, Wang, Yiming, Guo, Rongxiu, Zheng, Jianwei, Sun, Zejun, Zhang, Xinyue, Guo, Ying, Jia, Hongna, Liang, Qionglin and Sun, Hong-bin",
     "journal": "Journal of Catalysis",
@@ -1023,7 +1037,7 @@ const PUBLICATIONS_DATA = [
     "representative": true
   },
   {
-    "id": 74,
+    "id": 75,
     "title": "Highly Integrated Precursor-Derived FePO4/P-Doped C 2D Nanofilm-Encapsulated Ni2P@NC Matrix as an Electrocatalyst for Energy-Saving Hydrogen Production",
     "author": "Feng, Yanru, Xu, Wenjuan, Sun, Zejun, Li, Chengrui, Guo, Liutao, Li, Hong, Xu, Junli and Sun, Hong-bin",
     "journal": "ACS Sustainable Chemistry & Engineering",
@@ -1037,7 +1051,7 @@ const PUBLICATIONS_DATA = [
     "representative": true
   },
   {
-    "id": 75,
+    "id": 76,
     "title": "Iron Catalyzed Cascade Construction of Molybdenum Carbide Heterointerfaces for Understanding Hydrogen Evolution",
     "author": "Hu, Ze-Nan, Ai, Yongjian, Xu, Wenjuan, Zhang, Xinyue, Sun, Zejun, Guo, Liutao, Guo, Rongxiu, Wang, Yao, Ding, Kelong, Sun, Hong-bin, Hu, Jianshe, Liang, Qionglin and Yang, Yang",
     "journal": "Small",
@@ -1051,7 +1065,7 @@ const PUBLICATIONS_DATA = [
     "representative": true
   },
   {
-    "id": 76,
+    "id": 77,
     "title": "State of the art in flexible SERS sensors toward label-free and onsite detection: from design to applications",
     "author": "Xie, Liping, Zeng, Hedele, Zhu, Jiaxin, Zhang, Zelin, Sun, Hong-bin, Xia, Wen and Du, Yanan",
     "journal": "Nano Research",
@@ -1065,7 +1079,7 @@ const PUBLICATIONS_DATA = [
     "representative": true
   },
   {
-    "id": 77,
+    "id": 78,
     "title": "(Fe, Ni)-ZIF-8 derived sp2-C-rich carbon as surface coating for enhancing commercial LiFePO4 performance",
     "author": "Wang, Haipeng, Jia, Hongna, Wang, Yao, Ju, Na, Zhang, Xinyue, Tian, Yaxiong, Zhao, Shuya, Niu, Suyan, Jiang, Tong, Wang, Yiming, Li, Hong, Sun, Zejun, Zhang, Gang and Sun, Hong-bin",
     "journal": "Solid State Ionics",
@@ -1079,7 +1093,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 78,
+    "id": 79,
     "title": "A semi-encapsulated PdRh alloy heterojunction for the selective catalytic hydrogenation of nitrophenylacetylene to nitrostyrene",
     "author": "Zhang, Wenhui, Wang, Yiming, Ding, Kelong, Li, Hong, Sun, Zejun, Hu, Ze-Nan and Sun, Hong-bin",
     "journal": "Dalton Transactions",
@@ -1093,7 +1107,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 79,
+    "id": 80,
     "title": "Bell-shaped RuFe/Ni5P4 for efficient urea-assisted electrolytic hydrogen production",
     "author": "Xu, Wenjuan, Zhang, Wei, Sun, Zejun, Guo, Liutao, Xie, Liping, Li, Chengrui, Feng, Yanru, Liang, Qionglin, Yang, Yang and Sun, Hong-bin",
     "journal": "Sustainable Energy & Fuels",
@@ -1107,7 +1121,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 80,
+    "id": 81,
     "title": "Bimetallic RhIn/ZIF-8 for the catalyic chemoselective hydrogenation of nitrostyrene: Exploration of natural selectivity of hydrogen sources and enhancing intrinsic selectivity",
     "author": "Ding, Kelong, Hu, Ze-Nan, Zhang, Wenhui, Liang, Jiaxing, Wang, Yiming, Li, Hong, Sun, Zejun, Liang, Qionglin and Sun, Hong-bin",
     "journal": "Microporous and Mesoporous Materials",
@@ -1121,7 +1135,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 81,
+    "id": 82,
     "title": "Biochar microtube interconnected hydrotalcite nanosheets for the adsorption of aqueous Sb(III)",
     "author": "Zhang, Xinyue, Xie, Nianyi, Guo, Ying, Guo, Rongxiu, Jiang, Tong, Wang, Yao, Wang, Yiming, Niu, Dun, Qi, Yang and Sun, Hong-Bin",
     "journal": "Nanotechnology",
@@ -1135,7 +1149,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 82,
+    "id": 83,
     "title": "Direct sulfhydryl ligand derived UiO-66 for the removal of aqueous mercury and its subsequent application as a catalyst for transfer vinylation",
     "author": "Wang, Yiming, Zhu, Xu, Zhang, Xinyue, Zheng, Jianwei, Li, Hong, Xie, Nianyi, Guo, Ying, Sun, Hong-bin and Zhang, Gang",
     "journal": "Dalton Transactions",
@@ -1149,7 +1163,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 83,
+    "id": 84,
     "title": "Encapsulating Electron-Rich Pd NPs with Lewis Acidic MOF: Reconciling the Electron-Preference Conflict of the Catalyst for Cascade Condensation via Nitro Reduction",
     "author": "Wang, Yiming, Tian, Haimeng, Li, Hong, Deng, Xinchen, Zhang, Qiao, Ai, Yongjian, Sun, Zejun, Wang, Yu, Liu, Lei, Hu, Ze-Nan, Zhang, Xinyue, Guo, Rongxiu, Xu, Wenjuan, Liang, Qionglin and Sun, Hong-bin",
     "journal": "ACS Applied Materials & Interfaces",
@@ -1163,7 +1177,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 84,
+    "id": 85,
     "title": "Engineering monodispersed 2 nm Sb2S3 particles embedded in a porphyrin-based MOF-derived mesoporous carbon network via an adsorption method to construct a high-performance sodium-ion battery anode",
     "author": "Zhao, Shuya, Jia, Hongna, Wang, Yao, Ju, Na, Zhang, Xinyue, Guo, Ying, Wang, Yiming, Wang, Haipeng, Niu, Suyan, Lu, Yanming, Zhu, Lin and Sun, Hong-bin",
     "journal": "Dalton Transactions",
@@ -1177,7 +1191,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 85,
+    "id": 86,
     "title": "Highly dispersed Rh prepared by the in-situ etching-growth strategy for energy-saving hydrogen evolution",
     "author": "Guo, Liutao, Xu, Wenjuan, Sun, Zejun, Feng, Yanru, Li, Chengrui, Li, Hong, Liang, Qionglin, Xu, Junli and Sun, Hong-Bin",
     "journal": "Journal of the Taiwan Institute of Chemical Engineers",
@@ -1191,7 +1205,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 86,
+    "id": 87,
     "title": "Hollow rod assembly of Fe-MnO2 nanosheets prepared by in situ redox etching for the ultra-fast removal of antimony",
     "author": "Jiang, Tong, Xie, Nianyi, Guo, Ying, Wang, Yao, Guo, Rongxiu, Wang, Yiming, Niu, Dun, Zhang, Gang, Zhang, Xinyue and Sun, Hongbin",
     "journal": "Journal of Water Process Engineering",
@@ -1205,7 +1219,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 87,
+    "id": 88,
     "title": "Oligo-layer graphene stabilized fully exposed Fe-sites for ultra-sensitivity electrochemical detection of dopamine",
     "author": "Sun, Zejun, Sun, Shuang, Jiang, Xue, Ai, Yongjian, Xu, Wenjuan, Xie, Liping, Sun, Hong-bin and Liang, Qionglin",
     "journal": "Biosensors & Bioelectronics",
@@ -1219,7 +1233,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 88,
+    "id": 89,
     "title": "Organophosphine ligand derived sandwich-structural electrocatalyst for oxygen evolution reaction",
     "author": "Sun, Z. J., Xu, W. J., Guo, L. T., Han, Q., Gao, J. Y., Wang, J. P., Feng, Y. R., Li, C. R., Liang, Q. L., Sun, H. B. and Yang, Y.",
     "journal": "Journal of Energy Chemistry",
@@ -1233,7 +1247,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 89,
+    "id": 90,
     "title": "P-Induced Permeation of Nickel into WO3 Octahedra to Form a Synergistic Catalyst for Urea Oxidation",
     "author": "Xu, Wenjuan, Zhu, Lin, Sun, Zejun, Xue, Huichun, Guo, Liutao, Feng, Yanru, Li, Chengrui, Li, Hong, Wang, Yiming, Liang, Qionglin and Sun, Hong-bin",
     "journal": "Chemsuschem",
@@ -1247,7 +1261,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 90,
+    "id": 91,
     "title": "Porphyrin-MOF-derived carbon-encapsulated copper as a selective and leaching resistant catalyst for the hydrogenation of nitriles",
     "author": "Guo, Rongxiu, Zhang, Xinyue, Li, Xiaodong, Niu, Dun and Sun, Hongbin",
     "journal": "Journal of the Taiwan Institute of Chemical Engineers",
@@ -1261,7 +1275,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 91,
+    "id": 92,
     "title": "Recovery of antimony using biological waste and stepwise resourcization as catalysts for both polyesterification and transfer hydrogenation",
     "author": "Liang, Jiaxing, Hu, Ze-Nan, Zhang, Xinyue, Ai, Yongjian, Wang, Yao, Ding, Kelong, Gao, Jianyi, Wang, Jiaping, Niu, Dun and Sun, Hong-bin",
     "journal": "Colloids and Surfaces a-Physicochemical and Engineering Aspects",
@@ -1275,7 +1289,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 92,
+    "id": 93,
     "title": "Selective transfer hydrogenation of nitrobenzaldehydes over an extremely active synergistic MOF@Pt@MOF catalyst",
     "author": "Wang, Yiming, Li, Hong, Hu, Ze-nan, Chen, Xin, Sun, Zejun, Ai, Yongjian, Xu, Wenjuan, Zhang, Wenhui, Ding, Kelong, Li, Chengrui, Jiang, Tong, Zhao, Shuya, Wang, Haipeng, Zhang, Gang and Sun, Hong bin",
     "journal": "Microporous and Mesoporous Materials",
@@ -1289,7 +1303,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 93,
+    "id": 94,
     "title": "Sequentially Pitting-Grown Engineering on Ni Foam to Fabricate Vertical MnFeNi Hydroxide Arrays as a Facile-to-Prepare Catalyst with Ultralong Lifetime for Oxygen Evolution Reaction",
     "author": "Li, Chengrui, Xu, Wenjuan, Sun, Zejun, Feng, Yanru, Guo, Liutao, Wang, Yi-Ming, Li, Hong and Sun, Hong-Bin",
     "journal": "Energy & Fuels",
@@ -1303,7 +1317,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 94,
+    "id": 95,
     "title": "A hollow in hollow nanoreactor of H-PtCu@SiO2 for the selective transfer hydrogenation",
     "author": "Guo, Rongxiu, Zhang, Xinyue, Hu, Ze-Nan, Li, Hong, Gao, Jianyi, Wang, Jiaping, Liang, Qionglin, Li, Xiaodong, Niu, Dun and Sun, Hong-bin",
     "journal": "Chemical Engineering Journal",
@@ -1317,7 +1331,7 @@ const PUBLICATIONS_DATA = [
     "representative": true
   },
   {
-    "id": 95,
+    "id": 96,
     "title": "Multi-shell nanocomposites based multienzyme mimetics for efficient intracellular antioxidation",
     "author": "Ai, Yongjian, You, Jinzhi, Gao, Jianyi, Wang, Jiaping, Sun, Hong-bin, Ding, Mingyu and Liang, Qionglin",
     "journal": "Nano Research",
@@ -1331,7 +1345,7 @@ const PUBLICATIONS_DATA = [
     "representative": true
   },
   {
-    "id": 96,
+    "id": 97,
     "title": "Recent Advances in Nanozymes: From Matters to Bioapplications",
     "author": "Ai, Yongjian, Hu, Ze-Nan, Liang, Xiaoping, Sun, Hong-bin, Xin, Hongbo and Liang, Qionglin",
     "journal": "Advanced Functional Materials",
@@ -1345,7 +1359,7 @@ const PUBLICATIONS_DATA = [
     "representative": true
   },
   {
-    "id": 97,
+    "id": 98,
     "title": "Ternary NiFeMnOx compounds for adsorption of antimony and subsequent application in energy storage to avoid secondary pollution",
     "author": "Zhang, Xinyue, Guo, Ying, Xie, Nianyi, Guo, Rongxiu, Wang, Yao, Hu, Ze-Nan, Xu, Wenjuan, Ai, Yongjian, Gao, Jianyi, Wang, Jiaping, Liang, Qionglin, Niu, Dun, Sun, Hong-bin and Qi, Yang",
     "journal": "Separation and Purification Technology",
@@ -1359,7 +1373,7 @@ const PUBLICATIONS_DATA = [
     "representative": true
   },
   {
-    "id": 98,
+    "id": 99,
     "title": "Tuning the selectivity of catalytic nitriles hydrogenation by structure regulation in atomically dispersed Pd catalysts",
     "author": "Liu, Zhibo, Huang, Fei, Peng, Mi, Chen, Yunlei, Cai, Xiangbin, Wang, Linlin, Hu, Zenan, Wen, Xiaodong, Wang, Ning, Xiao, Dequan, Jiang, Hong, Sun, Hongbin, Liu, Hongyang and Ma, Ding",
     "journal": "Nature Communications",
@@ -1373,7 +1387,7 @@ const PUBLICATIONS_DATA = [
     "representative": true
   },
   {
-    "id": 99,
+    "id": 100,
     "title": "Ultimate Resourcization of Waste: Crab Shell-Derived Biochar for Antimony Removal and Sequential Utilization as an Anode for a Li-Ion Battery",
     "author": "Zhang, Xinyue, Wang, Yao, Ju, Na, Ai, Yongjian, Liu, Yangyang, Liang, Jiaxing, Hu, Ze-Nan, Guo, Rongxiu, Xu, Wenjuan, Zhang, Wei, Qi, Yang, Niu, Dun, Liang, Qionglin, Sun, Hong-bin and Yang, Yang",
     "journal": "Acs Sustainable Chemistry & Engineering",
@@ -1387,7 +1401,7 @@ const PUBLICATIONS_DATA = [
     "representative": true
   },
   {
-    "id": 100,
+    "id": 101,
     "title": "Adsorption and Photocatalytic Activity of Nano-magnetic Materials Fe3O4@C@TiO2-AgBr-Ag for Rhodamine B",
     "author": "Zheng, X., Zhang, X. Y., Hu, Q. L., Sun, H. B., Wang, L. S. and Li, X. W.",
     "journal": "Current Nanoscience",
@@ -1401,7 +1415,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 101,
+    "id": 102,
     "title": "Construction of a Clock Catalytic System: Highly Efficient and Self-Indicating Synthesis of Benzoheterocycles at Ambient Temperature",
     "author": "Xiong, Wu-Lin, Peng, Xiao-Chong, Zhong, Ren-Yuan, Zheng, Jianwei, Duo, Shuwang, Gong, Shan-Shan, Sun, Hong-bin and Sun, Qi",
     "journal": "Asian Journal of Organic Chemistry",
@@ -1415,7 +1429,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 102,
+    "id": 103,
     "title": "Highly dispersed Rh prepared by the in-situ etching-growth strategy for energy-saving hydrogen evolution",
     "author": "Guo, Liutao, Xu, Wenjuan, Sun, Zejun, Feng, Yanru, Li, Chengrui, Li, Hong, Liang, Qionglin, Xu, Junli and Sun, Hong-bin",
     "journal": "Journal of the Taiwan Institute of Chemical Engineers",
@@ -1429,7 +1443,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 103,
+    "id": 104,
     "title": "Hollow Mn/Co-LDH produced by in-situ etching-growth of MOF Nanoreactant for steady chemical immobilization of antimony",
     "author": "Xie, Nianyi, Zhang, Xinyue, Guo, Ying, Guo, Rongxiu, Wang, Yao, Sun, Zejun, Li, Hong, Jia, Hongna, Jiang, Tong, Gao, Jianyi, Wang, Jiaping, Niu, Dun and Sun, Hong-bin",
     "journal": "Journal of the Taiwan Institute of Chemical Engineers",
@@ -1443,7 +1457,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 104,
+    "id": 105,
     "title": "Insight into the selectivity of nano-catalytic nitroarenes reduction over other active groups by exploring hydrogen sources and metal components",
     "author": "Hu, Ze-Nan, Liang, Jiaxing, Ding, Kelong, Ai, Yongjian, Liang, Qionglin and Sun, Hong-bin",
     "journal": "Applied Catalysis a-General",
@@ -1457,7 +1471,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 105,
+    "id": 106,
     "title": "Insights into adsorptive removal of antimony contaminants: Functional materials, evaluation and prospective",
     "author": "Zhang, Xinyue, Xie, Nianyi, Guo, Ying, Niu, Dun, Sun, Hong-bin and Yang, Yang",
     "journal": "Journal of Hazardous Materials",
@@ -1471,7 +1485,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 106,
+    "id": 107,
     "title": "Investigation of antimony adsorption on a zirconium-porphyrin-based metal-organic framework",
     "author": "Guo, Ying, Zhang, Xinyue, Xie, Nianyi, Guo, Rongxiu, Wang, Yao, Sun, Zejun, Li, Hong, Jia, Hongna, Niu, Dun and Sun, Hong-bin",
     "journal": "Dalton Transactions",
@@ -1485,7 +1499,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 107,
+    "id": 108,
     "title": "Metal-Organic Framework-Encapsulated CoCu Nanoparticles for the Selective Transfer Hydrogenation of Nitrobenzaldehydes: Engineering Active Armor by the Half-Way Injection Method",
     "author": "Li, Yang, Li, Yu-Nong, Zheng, Jian-Wei, Dong, Xiao-Yun, Guo, Rong-Xiu, Wang, Yi-Ming, Hu, Ze-Nan, Ai, Yongjian, Liang, Qionglin and Sun, Hong-Bin",
     "journal": "Chemistry-a European Journal",
@@ -1499,7 +1513,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 108,
+    "id": 109,
     "title": "Novel core-shell nanocomposite as an effective heterogeneous catalyst for the synthesis of benzimidazoles",
     "author": "Zheng, Jianwei, Zhang, Liying, Li, Yang, Sun, Hongbin, Zhang, Gang and Sun, Qi",
     "journal": "Nanotechnology",
@@ -1513,7 +1527,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 109,
+    "id": 110,
     "title": "Polysulfone grafted with anthraquinone-hydroanthraquinone redox as a flexible membrane electrode for aqueous batteries",
     "author": "Li, Xiaojiao, Sun, Hong-bin and Sun, Xudong",
     "journal": "Polymer",
@@ -1527,7 +1541,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 110,
+    "id": 111,
     "title": "Ultrathin Modified Silica \\\"Skin\\\" for the Transfer Hydrogenation Catalyst: Improving Selectivity by Adjusting Surface Wettability",
     "author": "Guo, Rongxiu, He, Guangqi, Chen, Xinyu, Zhang, Xinyue, Hu, Ze-nan, Li, Xiaodong, Niu, Dun and Sun, Hong-bin",
     "journal": "Advanced Materials Interfaces",
@@ -1541,7 +1555,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 111,
+    "id": 112,
     "title": "Nickel-Catalyzed Synthesis of 3D Edge-Curled Graphene for High-Performance Lithium-Ion Batteries",
     "author": "Zhang, Jianghua, Ai, Yongjian, Wu, Jiajing, Zhang, Daile, Wang, Yun, Feng, Zhongmin, Sun, Hong-bin, Liang, Qionglin, Sun, Ting and Yang, Yang",
     "journal": "Advanced Functional Materials",
@@ -1555,7 +1569,7 @@ const PUBLICATIONS_DATA = [
     "representative": true
   },
   {
-    "id": 112,
+    "id": 113,
     "title": "Recycling Antimony(III) by Magnetic Carbon Nanospheres: Turning Waste to Recoverable Catalytic for Synthesis of Esters and Triazoles",
     "author": "Ren, Shucheng, Ai, Yongjian, Zhang, Xinyue, Ruan, Man, Hu, Ze-nan, Liu, Lei, Li, Jifan, Wang, Yao, Liang, JiaXing, Jia, Hongna, Liu, YangYang, Niu, Dun, Sun, Hong-bin and Liang, Qionglin",
     "journal": "ACS Sustainable Chemistry & Engineering",
@@ -1569,7 +1583,7 @@ const PUBLICATIONS_DATA = [
     "representative": true
   },
   {
-    "id": 113,
+    "id": 114,
     "title": "Cobalt-promoted fabrication of 3D carbon with a nanotube-sheet mutual support structure: scalable preparation of a high-performance anode material for Li-ion batteries",
     "author": "Wu, Jiajing, Zhang, Jianghua, Ai, Yongjian, Li, Jifan, Zhang, Xinyue, Hu, Ze-Nan, Wang, He, Liang, Qionglin and Sun, Hong-bin",
     "journal": "Nanotechnology",
@@ -1583,7 +1597,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 114,
+    "id": 115,
     "title": "In-situ Construction of Graphite-Supported Magnetic Carbocatalysts from a Metallo-Supramolecular Polymer: High Performance for Catalytic Transfer Hydrogenation",
     "author": "Ai, Yongjian, Liu, Lei, Hu, Ze-Nan, Li, Jifan, Ren, Shucheng, Wu, Jiajing, Long, Yang, Sun, Hong-bin and Liang, Qionglin",
     "journal": "Chemnanomat",
@@ -1597,7 +1611,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 115,
+    "id": 116,
     "title": "Iron diffusion-doped magnesium-aluminum layered double oxides as a multifunctional adsorbent for removal of F-, Sb(III) and methyl orange contaminants from water",
     "author": "Zhang, X. Y., Dai, B. S., Ren, S. C., Hu, Z. N., Zheng, X., Wang, Y., Sun, H. B., Niu, D. and Wang, L. S.",
     "journal": "Korean Journal of Chemical Engineering",
@@ -1611,7 +1625,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 116,
+    "id": 117,
     "title": "Selective Synthesis of Symmetrical Secondary Amines from Nitriles with a Pt-CuFe/Fe(3)O(4)Catalyst and Ammonia Borane as Hydrogen Donor",
     "author": "Guo, R. X., He, G. Q., Liu, L., Ai, Y. J., Hu, Z. N., Zhang, X. Y., Tian, H. M., Sun, H. B., Niu, D. and Liang, Q. L.",
     "journal": "Chempluschem",
@@ -1625,7 +1639,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 117,
+    "id": 118,
     "title": "Self-Polymerized Dopamine-Decorated Au NPs and Coordinated with Fe-MOF as a Dual Binding Sites and Dual Signal-Amplifying Electrochemical Aptasensor for the Detection of CEA",
     "author": "Li, Jifan, Liu, Lei, Ai, Yongjian, Liu, Yang, Sun, Hongbin and Liang, Qionglin",
     "journal": "Acs Applied Materials & Interfaces",
@@ -1639,7 +1653,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 118,
+    "id": 119,
     "title": "A ppm level Rh-based composite as an ecofriendly catalyst for transfer hydrogenation of nitriles: triple guarantee of selectivity for primary amines",
     "author": "Liu, Lei, Li, Jifan, Ai, Yongjian, Liu, Yuhong, Xiong, Jialiang, Wang, Hongdong, Qiao, Yijun, Liu, Wenrui, Tan, Shanchao, Feng, Shaofei, Wang, Kunpeng, Sun, Hongbin and Liang, Qionglin",
     "journal": "Green Chemistry",
@@ -1653,7 +1667,7 @@ const PUBLICATIONS_DATA = [
     "representative": true
   },
   {
-    "id": 119,
+    "id": 120,
     "title": "A Predictable Catalyst Model for Highly Active and Selective Catalysis of Hydrogenation of Nitroarenes: Comprehension of Various Precious Metal Nanoparticles",
     "author": "Hu, Ze-Nan, Ai, Yongjian, Liu, Lei, Chen, Yixin, Song, Xiang, Li, Jifan, Yu, Jiaheng, Tian, Haimeng, Guo, Rongxiu, Sun, Hong-bin, Hu, Jianshe and Liang, Qionglin",
     "journal": "Chemistryselect",
@@ -1667,7 +1681,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 120,
+    "id": 121,
     "title": "Facile and Large-Scale Fabrication of Sub-3 nm PtNi Nanoparticles Supported on Porous Carbon Sheet: A Bifunctional Material for the Hydrogen Evolution Reaction and Hydrogenation",
     "author": "Li, J. F., Liu, L., Ai, Y. J., Hu, Z. N., Xie, L. P., Bao, H. J., Wu, J. J., Tian, H. M., Guo, R. X., Ren, S. C., Xu, W. J., Sun, H. B., Zhang, G. and Liang, Q. L.",
     "journal": "Chemistry a European Journal",
@@ -1681,7 +1695,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 121,
+    "id": 122,
     "title": "Facile and Large-Scale Fabrication of Sub-3 nm PtNi Nanoparticles Supported on Porous Carbon Sheet: A Bifunctional Material for the Hydrogen Evolution Reaction and Hydrogenation",
     "author": "Li, Jifan, Liu, Lei, Ai, Yongjian, Hu, Zenan, Xie, Liping, Bao, Hongjie, Wu, Jiajing, Tian, Haimeng, Guo, Rongxiu, Ren, Shucheng, Xu, Wenjuan, Sun, Hongbin, Zhang, Gang and Liang, Qionglin",
     "journal": "Chemistry a European Journal",
@@ -1695,7 +1709,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 122,
+    "id": 123,
     "title": "Hydroxyl Assisted Rhodium Catalyst Supported on Goethite Nanoflower for Chemoselective Catalytic Transfer Hydrogenation of Fully Converted Nitrostyrenes",
     "author": "Hu, Zenan, Ai, Yongjian, Liu, Lei, Zhou, Junjie, Zhang, Gang, Liu, Hongqi, Liu, Xiangyu, Liu, Zhibo, Hu, Jianshe, Sun, Hong-bin and Liang, Qionglin",
     "journal": "Advanced Synthesis & Catalysis",
@@ -1709,7 +1723,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 123,
+    "id": 124,
     "title": "Low-Cost and Highly Sensitive Wearable Sensor Based on Napkin for Health Monitoring",
     "author": "Xie, Liping, Chen, Peng, Chen, Shuo, Yu, Kun and Sun, Hongbin",
     "journal": "Sensors",
@@ -1723,7 +1737,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 124,
+    "id": 125,
     "title": "Magnetically Hollow Pt Nanocages with Ultrathin Walls as a Highly Integrated Nanoreactor for Catalytic Transfer Hydrogenation Reaction",
     "author": "Ai, Yongjian, Hu, Zenan, Liu, Lei, Zhou, Junjie, Long, Yang, Li, Jifan, Ding, Mingyu, Sun, Hong-Bin and Liang, Qionglin",
     "journal": "Advanced Science",
@@ -1737,7 +1751,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 125,
+    "id": 126,
     "title": "Moderate Activity from Trace Palladium Alloyed with Copper for the Chemoselective Hydrogenation of -CN and -NO2 with HCOOH",
     "author": "Li, Jifan, Liu, Lei, Ai, Yongjian, Hu, Zenan, Liu, Zhibo, Guo, Rongxiu, Zhang, Cheng, Tian, Haimeng, Wu, Jiajing, Ruan, Man and Sun, Hongbin",
     "journal": "Chemistryselect",
@@ -1751,7 +1765,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 126,
+    "id": 127,
     "title": "Rh Catalyzed Selective Hydrogenation of Nitroarenes under Mild Conditions: Understanding the Functional Groups Attached to the Nanoparticles",
     "author": "Tian, Haimeng, Zhou, Junjie, Li, Yunong, Wang, Yiming, Liu, Lei, Ai, Yongjian, Hu, Ze-Nan, Li, Jifan, Guo, Rongxiu, Liu, Zhibo, Sun, Hong-bin and Liang, Qionglin",
     "journal": "Chemcatchem",
@@ -1765,7 +1779,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 127,
+    "id": 128,
     "title": "Two dimensional Rh/Fe3O4/g-C3N4-N enabled hydrazine mediated catalytic transfer hydrogenation of nitroaromatics: A predictable catalyst model with adjoining Rh",
     "author": "Hu, Zenan, Zhou, Junjie, Ai, Yongjian, Liu, Lei, Qi, Li, Jiang, Ruihang, Bao, Hongjie, Wang, Jingting, Hu, Jianshe, Sun, Hong-bin and Liang, Qionglin",
     "journal": "Journal of Catalysis",
@@ -1779,7 +1793,7 @@ const PUBLICATIONS_DATA = [
     "representative": true
   },
   {
-    "id": 128,
+    "id": 129,
     "title": "3D Porous Carbon Framework Stabilized Ultra-Uniform Nano gamma-Fe2O3: A Useful Catalyst System",
     "author": "Ai, Yongjian, He, Mengqi, Lv, Qianrui, Liu, Lei, Sun, Hong-bin, Ding, Mingyu and Liang, Qionglin",
     "journal": "Chemistry an Asian Journal",
@@ -1793,7 +1807,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 129,
+    "id": 130,
     "title": "Amorphous Flowerlike Goethite FeOOH Hierarchical Supraparticles: Superior Capability for Catalytic Hydrogenation of Nitroaromatics in Water",
     "author": "Ai, Y., Liu, L., Zhang, C., Qi, L., He, M., Liang, Z., Sun, H. B., Luo, G. and Liang, Q.",
     "journal": "ACS Appl Mater Interfaces",
@@ -1807,7 +1821,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 130,
+    "id": 131,
     "title": "Egg-like magnetically immobilized nanospheres: A long-lived catalyst model for the hydrogen transfer reaction in a continuous-flow reactor",
     "author": "Ai, Yongjian, Hu, Zenan, Shao, Zixing, Qi, Li, Liu, Lei, Zhou, Junjie, Sun, Hongbin and Liang, Qionglin",
     "journal": "Nano Research",
@@ -1821,7 +1835,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 131,
+    "id": 132,
     "title": "Metallo-supramolecular polymer engineered porous carbon framework encapsulated stable ultra-small nanoparticles: a general approach to construct highly dispersed catalysts",
     "author": "Ai, Y. J., He, M. Q., Zhang, F., Long, Y., Li, Y. Z., Han, Q., Ding, M. Y., Sun, H. B. and Liang, Q. L.",
     "journal": "Journal of Materials Chemistry A",
@@ -1835,7 +1849,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 132,
+    "id": 133,
     "title": "Metallo-supramolecular polymer engineered porous carbon framework encapsulated stable ultra-small nanoparticles: a general approach to construct highly dispersed catalysts",
     "author": "Ai, Yongjian, He, Mengqi, Zhang, Feng, Long, Yang, Li, Yunzheng, Han, Qiang, Ding, Mingyu, Sun, Hong-bin and Liang, Qionglin",
     "journal": "Journal of Materials Chemistry A",
@@ -1849,7 +1863,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 133,
+    "id": 134,
     "title": "Microwell Confined Iron Oxide Nanoparticles in Honeycomblike Carbon Spheres for the Adsorption of Sb(III) and Sequential Utilization as a Catalyst",
     "author": "Wang, Jingting, Chen, Yixin, Zhang, Ziqing, Ai, Yongjian, Liu, Lei, Qi, Li, Zhou, Junjie, Hu, Zenan, Jiang, Ruihang, Bao, Hongjie, Ren, Shucheng, Liang, Jiaxing, Sun, Hongbin, Niu, Dun and Liang, Qionglin",
     "journal": "ACS Sustainable Chemistry & Engineering",
@@ -1863,7 +1877,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 134,
+    "id": 135,
     "title": "Pd-CuFe Catalyst for Transfer Hydrogenation of Nitriles: Controllable Selectivity to Primary Amines and Secondary Amines",
     "author": "Liu, L., Liu, Y., Ai, Y., Li, J., Zhou, J., Fan, Z., Bao, H., Jiang, R., Hu, Z., Wang, J., Jing, K., Wang, Y., Liang, Q. and Sun, H.",
     "journal": "iScience",
@@ -1877,7 +1891,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 135,
+    "id": 136,
     "title": "Reusable rhodium catalyst for the selective transvinylation of sp 2 -C linked carboxylic acid",
     "author": "Jiang, Ruihang, Chen, Zhangpei, Zhan, Kun, Liu, Lei, Zhou, Junjie, Ai, Yongjian, Li, Shuang, Bao, Hongjie, Hu, Ze\\'nan, Qi, Li, Wang, Jingting and Sun, Hong-bin",
     "journal": "Tetrahedron Letters",
@@ -1891,7 +1905,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 136,
+    "id": 137,
     "title": "Stereoselective Vinylation under Mild Metal-Free Conditions to Synthesize N-Vinylazoles",
     "author": "Li, Shuang, Xiang, Heng, Jiang, Ruihang, Ju, Jia, Jiao, Pengchong, Yuan, Hualei, Sun, Hongbin and Cai, Huaqiang",
     "journal": "Chinese Journal of Organic Chemistry",
@@ -1905,7 +1919,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 137,
+    "id": 138,
     "title": "Synthesis of tetrazoles, triazoles, and imidazolines catalyzed by magnetic silica spheres grafted acid",
     "author": "Jiang, R. H., Sun, H. B., Li, S., Zhan, K., Zhou, J. J., Liu, L., Zhang, K., Liang, Q. L. and Chen, Z. P.",
     "journal": "Synthetic Communications",
@@ -1919,7 +1933,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 138,
+    "id": 139,
     "title": "Ultrafine FeCu Alloy Nanoparticles Magnetically Immobilized in Amine-Rich Silica Spheres for Dehalogenation-Proof Hydrogenation of Nitroarenes",
     "author": "Bao, H., Li, Y., Liu, L., Ai, Y., Zhou, J., Qi, L., Jiang, R., Hu, Z., Wang, J., Sun, H. and Liang, Q.",
     "journal": "Chemistry - A European Journal",
@@ -1933,7 +1947,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 139,
+    "id": 140,
     "title": "Porous silica-encapsulated and magnetically recoverable Rh NPs: a highly efficient, stable and green catalyst for catalytic transfer hydrogenation with \\\"slow-release\\\" of stoichiometric hydrazine in water",
     "author": "Zhou, Junjie, Li, Yunong, Sun, Hong-bin, Tang, Zhike, Qi, Li, Liu, Lei, Ai, Yongjian, Li, Shuang, Shao, Zixing and Liang, Qionglin",
     "journal": "Green Chemistry",
@@ -1947,7 +1961,7 @@ const PUBLICATIONS_DATA = [
     "representative": true
   },
   {
-    "id": 140,
+    "id": 141,
     "title": "A flow strategy for the rapid, safe and scalable synthesis of N-H 1, 2, 3-triazoles via acetic acid mediated cycloaddition between nitroalkene and NaN3",
     "author": "Li, Dong, Liu, Lei, Tian, Yu, Ai, Yongjian, Tang, Zhike, Sun, Hong-bin and Zhang, Gang",
     "journal": "Tetrahedron",
@@ -1961,7 +1975,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 141,
+    "id": 142,
     "title": "Bismuth iron oxide nanocomposite supported on graphene oxides as the high efficient, stable and reusable catalysts for the reduction of nitroarenes under continuous flow conditions",
     "author": "Sun, Hong-bin, Ai, Yongjian, Li, Dong, Tang, Zhike, Shao, Zixing and Liang, Qionglin",
     "journal": "Chemical Engineering Journal",
@@ -1975,7 +1989,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 142,
+    "id": 143,
     "title": "Immobilizing Multifunctional Fe2O3-SnO2 Nanoparticles to Carbon Nanospheres: An Extremely Active and Selective Catalyst for Hydrogen Transfer Reaction",
     "author": "Qi, Li, Li, Yunong, Liu, Lei, Zhou, Junjie, Ai, Yongjian, Tang, Zhike, Wang, Jingting, Bao, Hongjie, Zhang, Cheng, Liang, Qionglin, Sun, Hongbin and Niu, Dun",
     "journal": "Chemistryselect",
@@ -1989,7 +2003,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 143,
+    "id": 144,
     "title": "Noncovalently functionalized carbon nanotubes immobilized Fe--Bi bimetallic oxides as a heterogeneous nanocatalyst for reduction of nitroaromatics",
     "author": "Ai, Yongjian, Liu, Lei, Jing, Ke, Qi, Li, Fan, Zhibo, Zhou, Junjie, Sun, Hong-bin, Shao, Zixing and Liang, Qionglin",
     "journal": "Nano-Structures & Nano-Objects",
@@ -2003,7 +2017,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 144,
+    "id": 145,
     "title": "Preparation of Ti/Sb-SnO2-GO/PbO2 Electrode and Its Application in Electrochemical Oxidation Treatment of Ultralow-Concentration Residual Hydrazine in Water",
     "author": "Tang, Zhike, Zhou, Junjie, Qi, Li, Liu, Lei, Li, Shu\\'ang, Sun, Hongbin and Zhang, Gang",
     "journal": "International Journal of Electrochemical Science",
@@ -2017,7 +2031,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 145,
+    "id": 146,
     "title": "Recyclable Acid-Base Bifunctional Core-Shell-Shell Nanosphere Catalyzed Synthesis of 5-Aryl-1H-1,2,3-triazoles through the \\\"One-Pot\\\" Cyclization of Aldehydes, Nitromethane, and Sodium Azide",
     "author": "Liu, Lei, Ai, Yongjian, Li, Dong, Qi, Li, Zhou, Junjie, Tang, Zhike, Shao, Zixing, Liang, Qionglin and Sun, Hong-Bin",
     "journal": "Chemcatchem",
@@ -2031,7 +2045,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 146,
+    "id": 147,
     "title": "Rhodium Nanoparticles Loaded on Carbon-Wrapped Fe3O4 Sphere: an Efficient, Stable and Magnetically Recoverable Catalyst for the Catalytic Transfer Hydrogenation of Nitroarenes in Water",
     "author": "Zhou, Junjie, Chen, Zhangpei, Hu, Zenan, Li, Kang, Ai, Yongjian, Li, Shuang, Qi, Li, Tang, Zhike, Liu, Lei and Sun, Hong-bin",
     "journal": "Chemistryselect",
@@ -2045,7 +2059,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 147,
+    "id": 148,
     "title": "CATALYTIC CYCLIZATION OF 2,3-DIBROMOPROPIONATES WITH BENZYL AZIDES TO AFFORD 1-BENZYL-1,2,3-TRIAZOLE-4-CARBOXYLATE: THE USE OF A NONTOXIC BISMUTH CATALYST",
     "author": "Sun, H. B., Li, D., Xie, W. P. and Deng, X. L.",
     "journal": "Heterocycles",
@@ -2059,7 +2073,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 148,
+    "id": 149,
     "title": "连续流微反应器中CuCN\\<sup\\>-\\</sup\\>TsOH催化合成2-芳基-4,5-二氢-1\\<em\\>H\\</em\\>-咪唑啉",
     "author": "周俊杰, 唐志珂, 张超, 王洞天, 张开, 孙宏滨",
     "journal": "有机化学",
@@ -2073,7 +2087,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 149,
+    "id": 150,
     "title": "Copper promoted catalytic cleavage of esters under nearly neutral conditions in the presence of NaN3",
     "author": "Sun, Hong-bin, Ai, Yongjian, Ren, Shanshan, Li, Yuanyuan and Li, Dong",
     "journal": "Tetrahedron Letters",
@@ -2087,7 +2101,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 150,
+    "id": 151,
     "title": "Cp2ZrCl2-catalyzed synthesis of 2-aminovinyl benzimidazoles under microwave conditions",
     "author": "Sun, Q., Wang, C. J., Gong, S. S., Ai, Y. J. and Sun, H. B.",
     "journal": "Chinese Chemical Letters",
@@ -2101,7 +2115,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 151,
+    "id": 152,
     "title": "Synthesis and Molecular Structures of BINOL Complexes: An STM Investigation of 2D Self-Assembly",
     "author": "Zeng, Xianghua, Chang, Shaoqing, Deng, Ke, Zhang, Junyong, Sun, Hongbin, Zeng, Qingdao and Xie, Jingli",
     "journal": "Crystal Growth & Design",
@@ -2115,7 +2129,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 152,
+    "id": 153,
     "title": "5-芳基四氮唑衍生物的高效合成方法与酯基的伴生降解",
     "author": "孙宏滨, 孙源华, 陈文龙, 秦鹏, 齐轩",
     "journal": "有机化学",
@@ -2129,7 +2143,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 153,
+    "id": 154,
     "title": "An Efficient Approach To The Synthesis Of 5-Aryl-1H-Tetrazole Derivatives Accompanying with The Cleavage Of Ester Group",
     "author": "Sun, Hong-bin, Sun, Yuanhua, Chen, Wenlong, Qin, Peng and Qi, Xuan",
     "journal": "Chinese Journal of Organic Chemistry",
@@ -2143,7 +2157,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 154,
+    "id": 155,
     "title": "Hydrolysis Kinetics of Chloroacetic Acid with Sodium Hydroxide Under Strong Alkaline Conditions",
     "author": "Li, W. Z., Chang, S. Q., Chen, X., Qi, X. and Sun, H. B.",
     "journal": "Asian Journal of Chemistry",
@@ -2157,7 +2171,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 155,
+    "id": 156,
     "title": "THE HYDROLYSIS KINETICS OF CHLOROACETIC ACID WITH SODIUM HYDROXIDE UNDER STRONG ALKALINE CONDITIONS",
     "author": "Li, W. Z., Chen, X., Qi, X. and Sun, H. B.",
     "journal": "Journal of Investigative Medicine",
@@ -2171,7 +2185,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 156,
+    "id": 157,
     "title": "Application of phase transfer catalyst in the synthesis of cyhalofop butyl",
     "author": "Li, W. Z., Liu, H. Q., Qi, X. and Sun, H. B.",
     "journal": "Journal of Chemical and Pharmaceutical Research",
@@ -2185,7 +2199,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 157,
+    "id": 158,
     "title": "Nanosized Ferric Hydroxide Catalyzed C-O Cross-Coupling of Phenol and Halides to Generate Phenoxy Ether",
     "author": "Sun, Hong Bin, Sun, Yuan Hua, Tian, Xiao Hua, Zhao, Yun Xia and Qi, Xuan",
     "journal": "Asian Journal of Chemistry;",
@@ -2199,7 +2213,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 158,
+    "id": 159,
     "title": "A Green Synthesis Technique of Bentazone without Discharging Waste Water",
     "author": "Qi, Xuan, Fu, Zhong Tian, Li, Liang, Hu, Xiao Min and Sun, Hong Bin",
     "journal": "Advanced Materials Research",
@@ -2213,7 +2227,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 159,
+    "id": 160,
     "title": "Copper(I)-catalyzed reaction of diaryl buta-1,3-diynes with cyclic amines: an atom-economic approach to amino-substituted naphthalene derivatives",
     "author": "Sun, Hongbin, Wu, Xiaoli and Hua, Ruimao",
     "journal": "Tetrahedron Letters",
@@ -2227,7 +2241,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 160,
+    "id": 161,
     "title": "InCl\\<sub\\>3\\</sub\\>: an Airstable and Water-Tolerant Catalyst for the Selective Synthesis of 5-Aryl Tetrazole",
     "author": "Sun, Hong Bin, Chen, Wen Long, Sun, Yuan Hua, Qin, Peng and Qi, Xuan",
     "journal": "Advanced Materials Research",
@@ -2241,7 +2255,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 161,
+    "id": 162,
     "title": "An efficient synthesis of unsymmetrical diarylmethanes from the dehydration of arenes with benzyl alcohols using InCl3·4H2O/acetylacetone catalyst system",
     "author": "Sun, Hong-Bin, Li, Biao, Chen, Songjie, Li, Jie and Hua, Ruimao",
     "journal": "Tetrahedron",
@@ -2255,7 +2269,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 162,
+    "id": 163,
     "title": "An Efficient Bismuth(III) Chloride-Catalyzed Synthesis of 1,1-Diarylalkenesvia Friedel--Crafts Reaction of Acyl Chloride or Vinyl Chloride with Arenes",
     "author": "Sun, Hongbin, Hua, Ruimao, Chen, Songjie and Yin, Yingwu",
     "journal": "Advanced Synthesis & Catalysis",
@@ -2269,7 +2283,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 163,
+    "id": 164,
     "title": "An efficient synthesis of diarylmethanes via InCl3·4H2O-catalyzed dehydration of electron-rich arenes with trioxane",
     "author": "Sun, Hong-Bin, Hua, Ruimao and Yin, Yingwu",
     "journal": "Tetrahedron Letters",
@@ -2283,7 +2297,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 164,
+    "id": 165,
     "title": "ZrOCl2 center dot 8H(2)O: An efficient, cheap and reusable catalyst for the esterification of acrylic acid and other carboxylic acids with equimolar amounts of alcohols",
     "author": "Sun, H. B., Hua, R. M. and Yin, Y. W.",
     "journal": "Molecules",
@@ -2297,7 +2311,7 @@ const PUBLICATIONS_DATA = [
     "representative": false
   },
   {
-    "id": 165,
+    "id": 166,
     "title": "Highly efficient nitration of phenolic compounds in solid phase or solution using Bi(NO3)(3)center dot 5H(2)O as nitrating reagent",
     "author": "Sun, H. B., Hua, R. M. and Yin, Y. W.",
     "journal": "Journal of Organic Chemistry",

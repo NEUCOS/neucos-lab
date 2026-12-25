@@ -137,7 +137,7 @@ window.PUBLICATIONS_DATA = [
     "year": 2025,
     "volume": "17",
     "pages": "64480-64489",
-    "doi": "",
+    "doi": "10.1021/acsami.5c16794",
     "role": "corresponding",
     "badge": "JCR 一区 · IF=8.2",
     "category": "hydrogen",

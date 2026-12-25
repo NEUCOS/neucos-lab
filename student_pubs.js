@@ -75,15 +75,17 @@
   function pubItem(p) {
     var doi = p.doi ? '<a class="sp-doi" href="https://doi.org/' + encodeURI(p.doi) +
       '" target="_blank" rel="noopener noreferrer">DOI ↗</a>' : '';
+    var flagText = p.f === 2 ? '共同一作' : (p.f ? '第一作者' : '共同署名');
     return '<li class="sp-pub-item">' +
-      '<span class="sp-pub-flag ' + (p.f ? 'is-first' : '') + '">' + (p.f ? '第一作者' : '共同署名') + '</span>' +
+      '<span class="sp-pub-flag ' + (p.f ? 'is-first' : '') + '">' + flagText + '</span>' +
       '<div class="sp-pub-body"><div class="sp-pub-title">' + esc(p.t) + '</div>' +
       '<div class="sp-pub-meta">' + esc(p.j) + ' · ' + p.y + ' ' + doi + '</div></div></li>';
   }
 
   function card(d) {
     var firsts = d.p.filter(function (x) { return x.f; });
-    var rep = d.p[0];
+    var rep = firsts[0] || d.p[0];
+    var repLabel = rep && rep.f === 2 ? '代表作（共同一作）' : (rep && rep.f ? '代表作（第一作者）' : '代表作');
     var tags = '';
     if (firsts.length) tags += '<span class="sp-tag is-first">第一作者 ' + firsts.length + ' 篇</span>';
     if (d.p.length) tags += '<span class="sp-tag is-co">署名 ' + d.p.length + ' 篇</span>';
@@ -103,7 +105,7 @@
     }
 
     var repHtml = rep
-      ? '<div class="sp-rep"><span class="sp-rep-label">代表作</span>' +
+      ? '<div class="sp-rep"><span class="sp-rep-label">' + repLabel + '</span>' +
         '<span class="sp-rep-title">' + esc(rep.t) + '</span>' +
         '<span class="sp-rep-meta">' + esc(rep.j) + ' · ' + rep.y + '</span>' +
         (rep.doi ? '<a class="sp-doi" href="https://doi.org/' + encodeURI(rep.doi) +
